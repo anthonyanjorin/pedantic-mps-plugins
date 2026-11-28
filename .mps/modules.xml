@@ -2,8 +2,9 @@
 <project version="4">
   <component name="MPSProject">
     <projectModules>
-      <modulePath path="$PROJECT_DIR$/plantuml/languages/de.anjorin.mps.pedantic.plantuml/de.anjorin.mps.pedantic.plantuml.mpl" folder="PlantUML" />
-      <modulePath path="$PROJECT_DIR$/plantuml/solutions/de.anjorin.mps.pedantic.plantuml.pluginSolution/de.anjorin.mps.pedantic.plantuml.pluginSolution.msd" folder="PlantUML" />
+      <modulePath path="$PROJECT_DIR$/plantuml/languages/de.anjorin.mps.pedantic.plantuml/de.anjorin.mps.pedantic.plantuml.mpl" folder="Pedantic.PlantUML" />
+      <modulePath path="$PROJECT_DIR$/plantuml/solutions/de.anjorin.mps.pedantic.plantuml.pluginSolution/de.anjorin.mps.pedantic.plantuml.pluginSolution.msd" folder="Pedantic.PlantUML" />
+      <modulePath path="$PROJECT_DIR$/solutions/de.anjorin.mps.pedantic.plantuml.docu/de.anjorin.mps.pedantic.plantuml.docu.msd" folder="Pedantic.PlantUML" />
     </projectModules>
   </component>
 </project>
