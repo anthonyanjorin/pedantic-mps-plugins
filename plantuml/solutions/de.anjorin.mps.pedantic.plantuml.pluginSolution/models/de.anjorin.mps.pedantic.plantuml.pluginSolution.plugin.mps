@@ -258,6 +258,7 @@
         <child id="8276990574895933172" name="throwable" index="1zc67B" />
       </concept>
       <concept id="1073239437375" name="jetbrains.mps.baseLanguage.structure.NotEqualsExpression" flags="nn" index="3y3z36" />
+      <concept id="1081855346303" name="jetbrains.mps.baseLanguage.structure.BreakStatement" flags="nn" index="3zACq4" />
       <concept id="1178549954367" name="jetbrains.mps.baseLanguage.structure.IVisible" flags="ngI" index="1B3ioH">
         <child id="1178549979242" name="visibility" index="1B3o_S" />
       </concept>
@@ -272,6 +273,15 @@
         <child id="8276990574886367510" name="catchClause" index="1zxBo5" />
         <child id="8276990574886367508" name="body" index="1zxBo7" />
         <child id="5351203823916750334" name="resource" index="3J1_TS" />
+      </concept>
+      <concept id="1163670490218" name="jetbrains.mps.baseLanguage.structure.SwitchStatement" flags="nn" index="3KaCP$">
+        <child id="1163670592366" name="defaultBlock" index="3Kb1Dw" />
+        <child id="1163670766145" name="expression" index="3KbGdf" />
+        <child id="1163670772911" name="case" index="3KbHQx" />
+      </concept>
+      <concept id="1163670641947" name="jetbrains.mps.baseLanguage.structure.SwitchCase" flags="ng" index="3KbdKl">
+        <child id="1163670677455" name="expression" index="3Kbmr1" />
+        <child id="1163670683720" name="body" index="3Kbo56" />
       </concept>
       <concept id="5497648299878491908" name="jetbrains.mps.baseLanguage.structure.BaseVariableReference" flags="nn" index="1M0zk4">
         <reference id="5497648299878491909" name="baseVariableDeclaration" index="1M0zk5" />
@@ -358,8 +368,15 @@
       </concept>
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
+      <concept id="1133920641626" name="jetbrains.mps.lang.core.structure.BaseConcept" flags="ng" index="2VYdi">
+        <child id="5169995583184591170" name="smodelAttribute" index="lGtFl" />
+      </concept>
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
+      </concept>
+      <concept id="4222318806802425298" name="jetbrains.mps.lang.core.structure.SuppressErrorsAnnotation" flags="ng" index="15s5l7">
+        <property id="8575328350543493365" name="message" index="huDt6" />
+        <property id="2423417345669755629" name="filter" index="1eyWvh" />
       </concept>
     </language>
     <language id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text">
@@ -888,6 +905,10 @@
             <node concept="3clFbJ" id="6NgVmTsHXrf" role="3cqZAp">
               <node concept="3clFbS" id="6NgVmTsHXrh" role="3clFbx">
                 <node concept="3clFbF" id="6H_0eGdxucK" role="3cqZAp">
+                  <node concept="15s5l7" id="6H_0eGdBtBp" role="lGtFl">
+                    <property role="1eyWvh" value="FLAVOUR_ISSUE_KIND=&quot;typesystem (typesystem)&quot;;FLAVOUR_MESSAGE=&quot;Warning: Argument might be null&quot;;FLAVOUR_RULE_ID=&quot;[r:00000000-0000-4000-0000-011c895902c5(jetbrains.mps.baseLanguage.typesystem)/4235809288654203516]&quot;;" />
+                    <property role="huDt6" value="Warning: Argument might be null" />
+                  </node>
                   <node concept="2OqwBi" id="6H_0eGdy7NK" role="3clFbG">
                     <node concept="2OqwBi" id="6H_0eGdy6ua" role="2Oq$k0">
                       <node concept="2OqwBi" id="6H_0eGdy50f" role="2Oq$k0">
@@ -1094,12 +1115,6 @@
             </node>
           </node>
         </node>
-        <node concept="3clFbH" id="6NgVmTsEgyp" role="3cqZAp" />
-        <node concept="2xdQw9" id="6NgVmTsEiZx" role="3cqZAp">
-          <node concept="37vLTw" id="6NgVmTsEmKv" role="9lYJi">
-            <ref role="3cqZAo" node="6gwSC6lPCXb" resolve="plantUML" />
-          </node>
-        </node>
         <node concept="3clFbH" id="6NgVmTsEgyq" role="3cqZAp" />
         <node concept="3cpWs8" id="6gwSC6lPCXj" role="3cqZAp">
           <node concept="3cpWsn" id="6gwSC6lPCXk" role="3cpWs9">
@@ -1177,17 +1192,6 @@
           </node>
         </node>
         <node concept="3clFbH" id="6NgVmTsxIN9" role="3cqZAp" />
-        <node concept="2xdQw9" id="6NgVmTsxJuM" role="3cqZAp">
-          <node concept="3cpWs3" id="6NgVmTsxMu4" role="9lYJi">
-            <node concept="37vLTw" id="6NgVmTsxMPG" role="3uHU7w">
-              <ref role="3cqZAo" node="6gwSC6lPCb6" resolve="title" />
-            </node>
-            <node concept="Xl_RD" id="6NgVmTsxJuO" role="3uHU7B">
-              <property role="Xl_RC" value="Adding tab for: " />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbH" id="6gwSC6lPDzv" role="3cqZAp" />
         <node concept="3cpWs8" id="6gwSC6lPDSo" role="3cqZAp">
           <node concept="3cpWsn" id="6gwSC6lPDSn" role="3cpWs9">
             <property role="TrG5h" value="tabPanel" />
@@ -1440,16 +1444,6 @@
                           </node>
                         </node>
                       </node>
-                      <node concept="2xdQw9" id="6NgVmTsAVmQ" role="3cqZAp">
-                        <node concept="3cpWs3" id="6NgVmTsAZWM" role="9lYJi">
-                          <node concept="37vLTw" id="6NgVmTsB0rS" role="3uHU7w">
-                            <ref role="3cqZAo" node="6gwSC6lPCb6" resolve="title" />
-                          </node>
-                          <node concept="Xl_RD" id="6NgVmTsAVmS" role="3uHU7B">
-                            <property role="Xl_RC" value="Showing: " />
-                          </node>
-                        </node>
-                      </node>
                     </node>
                   </node>
                 </node>
@@ -1472,16 +1466,6 @@
               <node concept="3clFbT" id="6NgVmTs_AI3" role="37wK5m">
                 <property role="3clFbU" value="true" />
               </node>
-            </node>
-          </node>
-        </node>
-        <node concept="2xdQw9" id="6NgVmTsz8cc" role="3cqZAp">
-          <node concept="3cpWs3" id="6NgVmTszbPF" role="9lYJi">
-            <node concept="37vLTw" id="6NgVmTszcev" role="3uHU7w">
-              <ref role="3cqZAo" node="6gwSC6lPCb6" resolve="title" />
-            </node>
-            <node concept="Xl_RD" id="6NgVmTsz8ce" role="3uHU7B">
-              <property role="Xl_RC" value="Added tab for: " />
             </node>
           </node>
         </node>
@@ -1510,13 +1494,8 @@
               <node concept="Xl_RD" id="6NgVmTsJdUo" role="3uHU7w">
                 <property role="Xl_RC" value="svg a:hover rect, svg a:hover polygon, svg a:hover ellipse { filter: brightness(0.90); }" />
               </node>
-              <node concept="3cpWs3" id="6NgVmTsJ05E" role="3uHU7B">
-                <node concept="Xl_RD" id="6NgVmTsIV1X" role="3uHU7B">
-                  <property role="Xl_RC" value="&lt;head&gt;&lt;style&gt;\n" />
-                </node>
-                <node concept="Xl_RD" id="6NgVmTsJ5FS" role="3uHU7w">
-                  <property role="Xl_RC" value="svg a, svg a * { cursor : pointer !important;}\n" />
-                </node>
+              <node concept="Xl_RD" id="6NgVmTsIV1X" role="3uHU7B">
+                <property role="Xl_RC" value="&lt;head&gt;&lt;style&gt;\n" />
               </node>
             </node>
           </node>
@@ -1700,72 +1679,112 @@
       <node concept="17QB3L" id="6gwSC6lP$Wi" role="3clF45" />
       <node concept="3clFbS" id="6gwSC6lP$Wj" role="3clF47">
         <node concept="3cpWs6" id="6gwSC6lP$Wk" role="3cqZAp">
-          <node concept="3cpWs3" id="6gwSC6lP$Wl" role="3cqZAk">
-            <node concept="3cpWs3" id="6gwSC6lP$Wm" role="3uHU7B">
-              <node concept="3cpWs3" id="6gwSC6lP$Wn" role="3uHU7B">
-                <node concept="3cpWs3" id="6gwSC6lP$Wo" role="3uHU7B">
-                  <node concept="3cpWs3" id="6gwSC6lP$Wp" role="3uHU7B">
-                    <node concept="3cpWs3" id="6gwSC6lP$Wq" role="3uHU7B">
-                      <node concept="3cpWs3" id="6gwSC6lP$Wr" role="3uHU7B">
-                        <node concept="3cpWs3" id="6gwSC6lP$Ws" role="3uHU7B">
-                          <node concept="3cpWs3" id="6gwSC6lP$Wt" role="3uHU7B">
-                            <node concept="3cpWs3" id="6gwSC6lP$Wu" role="3uHU7B">
-                              <node concept="3cpWs3" id="6gwSC6lP$Wv" role="3uHU7B">
-                                <node concept="3cpWs3" id="6gwSC6lP$Ww" role="3uHU7B">
-                                  <node concept="3cpWs3" id="6gwSC6lP$Wx" role="3uHU7B">
-                                    <node concept="Xl_RD" id="6gwSC6lP$Wy" role="3uHU7B">
-                                      <property role="Xl_RC" value="&lt;script&gt;" />
-                                    </node>
-                                    <node concept="Xl_RD" id="6gwSC6lP$Wz" role="3uHU7w">
-                                      <property role="Xl_RC" value="const viewer = document.getElementById('viewer'); " />
-                                    </node>
-                                  </node>
-                                  <node concept="Xl_RD" id="6gwSC6lP$W$" role="3uHU7w">
-                                    <property role="Xl_RC" value="const svg = document.getElementById('svg-content'); " />
-                                  </node>
-                                </node>
-                                <node concept="Xl_RD" id="6gwSC6lP$W_" role="3uHU7w">
-                                  <property role="Xl_RC" value="let scale = 1, panX = 0, panY = 0, isDragging = false, startX, startY; " />
-                                </node>
-                              </node>
-                              <node concept="Xl_RD" id="6gwSC6lP$WA" role="3uHU7w">
-                                <property role="Xl_RC" value="viewer.addEventListener('wheel', (e) =&gt; { e.preventDefault(); const zoomIntensity = 0.1;" />
-                              </node>
-                            </node>
-                            <node concept="Xl_RD" id="6gwSC6lP$WB" role="3uHU7w">
-                              <property role="Xl_RC" value=" if (e.deltaY &lt; 0) { scale *= (1 + zoomIntensity); } else { scale /= (1 + zoomIntensity); } " />
-                            </node>
-                          </node>
-                          <node concept="Xl_RD" id="6gwSC6lP$WC" role="3uHU7w">
-                            <property role="Xl_RC" value="scale = Math.max(0.2, Math.min(10, scale)); updateTransform(); }); " />
-                          </node>
-                        </node>
-                        <node concept="Xl_RD" id="6gwSC6lP$WD" role="3uHU7w">
-                          <property role="Xl_RC" value="viewer.addEventListener('mousedown', (e) =&gt; { isDragging = true; viewer.style.cursor = 'grabbing'; " />
-                        </node>
-                      </node>
-                      <node concept="Xl_RD" id="6gwSC6lP$WE" role="3uHU7w">
-                        <property role="Xl_RC" value="startX = e.clientX - panX; startY = e.clientY - panY; }); " />
-                      </node>
-                    </node>
-                    <node concept="Xl_RD" id="6gwSC6lP$WF" role="3uHU7w">
-                      <property role="Xl_RC" value="window.addEventListener('mousemove', (e) =&gt; { if (!isDragging) return; " />
-                    </node>
-                  </node>
-                  <node concept="Xl_RD" id="6gwSC6lP$WG" role="3uHU7w">
-                    <property role="Xl_RC" value="panX = e.clientX - startX; panY = e.clientY - startY; updateTransform(); }); " />
-                  </node>
-                </node>
-                <node concept="Xl_RD" id="6gwSC6lP$WH" role="3uHU7w">
-                  <property role="Xl_RC" value="window.addEventListener('mouseup', () =&gt; { isDragging = false; viewer.style.cursor = 'grab'; }); " />
-                </node>
-              </node>
-              <node concept="Xl_RD" id="6gwSC6lP$WI" role="3uHU7w">
-                <property role="Xl_RC" value="function updateTransform() { svg.style.transform = `translate(${panX}px, ${panY}px) scale(${scale})`; }" />
-              </node>
-            </node>
+          <node concept="3cpWs3" id="6H_0eGd$RjJ" role="3cqZAk">
             <node concept="Xl_RD" id="6gwSC6lP$WJ" role="3uHU7w">
               <property role="Xl_RC" value="&lt;/script&gt;" />
+            </node>
+            <node concept="3cpWs3" id="6H_0eGd_sD6" role="3uHU7B">
+              <node concept="Xl_RD" id="6H_0eGd_t1f" role="3uHU7w">
+                <property role="Xl_RC" value="}});" />
+              </node>
+              <node concept="3cpWs3" id="6H_0eGd_pqy" role="3uHU7B">
+                <node concept="3cpWs3" id="6H_0eGd_mYy" role="3uHU7B">
+                  <node concept="3cpWs3" id="6H_0eGd_iJ6" role="3uHU7B">
+                    <node concept="3cpWs3" id="6H_0eGd_htj" role="3uHU7B">
+                      <node concept="3cpWs3" id="6H_0eGd_a0B" role="3uHU7B">
+                        <node concept="3cpWs3" id="6H_0eGd_bon" role="3uHU7B">
+                          <node concept="Xl_RD" id="6H_0eGd$TgD" role="3uHU7w">
+                            <property role="Xl_RC" value="viewer.addEventListener('mouseover', (e) =&gt; {" />
+                          </node>
+                          <node concept="3cpWs3" id="6gwSC6lP$Wl" role="3uHU7B">
+                            <node concept="3cpWs3" id="6gwSC6lP$Wm" role="3uHU7B">
+                              <node concept="3cpWs3" id="6gwSC6lP$Wn" role="3uHU7B">
+                                <node concept="3cpWs3" id="6gwSC6lP$Wo" role="3uHU7B">
+                                  <node concept="3cpWs3" id="6gwSC6lP$Wp" role="3uHU7B">
+                                    <node concept="3cpWs3" id="6gwSC6lP$Wq" role="3uHU7B">
+                                      <node concept="3cpWs3" id="6gwSC6lP$Wr" role="3uHU7B">
+                                        <node concept="3cpWs3" id="6gwSC6lP$Ws" role="3uHU7B">
+                                          <node concept="3cpWs3" id="6gwSC6lP$Wt" role="3uHU7B">
+                                            <node concept="3cpWs3" id="6gwSC6lP$Wu" role="3uHU7B">
+                                              <node concept="3cpWs3" id="6gwSC6lP$Wv" role="3uHU7B">
+                                                <node concept="3cpWs3" id="6gwSC6lP$Ww" role="3uHU7B">
+                                                  <node concept="3cpWs3" id="6gwSC6lP$Wx" role="3uHU7B">
+                                                    <node concept="Xl_RD" id="6gwSC6lP$Wy" role="3uHU7B">
+                                                      <property role="Xl_RC" value="&lt;script&gt;" />
+                                                    </node>
+                                                    <node concept="Xl_RD" id="6gwSC6lP$Wz" role="3uHU7w">
+                                                      <property role="Xl_RC" value="const viewer = document.getElementById('viewer'); " />
+                                                    </node>
+                                                  </node>
+                                                  <node concept="Xl_RD" id="6gwSC6lP$W$" role="3uHU7w">
+                                                    <property role="Xl_RC" value="const svg = document.getElementById('svg-content'); " />
+                                                  </node>
+                                                </node>
+                                                <node concept="Xl_RD" id="6gwSC6lP$W_" role="3uHU7w">
+                                                  <property role="Xl_RC" value="let scale = 1, panX = 0, panY = 0, isDragging = false, startX, startY; " />
+                                                </node>
+                                              </node>
+                                              <node concept="Xl_RD" id="6gwSC6lP$WA" role="3uHU7w">
+                                                <property role="Xl_RC" value="viewer.addEventListener('wheel', (e) =&gt; { e.preventDefault(); const zoomIntensity = 0.1;" />
+                                              </node>
+                                            </node>
+                                            <node concept="Xl_RD" id="6gwSC6lP$WB" role="3uHU7w">
+                                              <property role="Xl_RC" value=" if (e.deltaY &lt; 0) { scale *= (1 + zoomIntensity); } else { scale /= (1 + zoomIntensity); } " />
+                                            </node>
+                                          </node>
+                                          <node concept="Xl_RD" id="6gwSC6lP$WC" role="3uHU7w">
+                                            <property role="Xl_RC" value="scale = Math.max(0.2, Math.min(10, scale)); updateTransform(); }); " />
+                                          </node>
+                                        </node>
+                                        <node concept="Xl_RD" id="6gwSC6lP$WD" role="3uHU7w">
+                                          <property role="Xl_RC" value="viewer.addEventListener('mousedown', (e) =&gt; { isDragging = true; window.location.href = 'https://mps.local/__cursor/move'; " />
+                                        </node>
+                                      </node>
+                                      <node concept="Xl_RD" id="6gwSC6lP$WE" role="3uHU7w">
+                                        <property role="Xl_RC" value="startX = e.clientX - panX; startY = e.clientY - panY; }); " />
+                                      </node>
+                                    </node>
+                                    <node concept="Xl_RD" id="6gwSC6lP$WF" role="3uHU7w">
+                                      <property role="Xl_RC" value="window.addEventListener('mousemove', (e) =&gt; { if (!isDragging) return; " />
+                                    </node>
+                                  </node>
+                                  <node concept="Xl_RD" id="6gwSC6lP$WG" role="3uHU7w">
+                                    <property role="Xl_RC" value="panX = e.clientX - startX; panY = e.clientY - startY; updateTransform(); }); " />
+                                  </node>
+                                </node>
+                                <node concept="Xl_RD" id="6gwSC6lP$WH" role="3uHU7w">
+                                  <property role="Xl_RC" value="window.addEventListener('mouseup', () =&gt; { isDragging = false; window.location.href = 'https://mps.local/__cursor/default'; }); " />
+                                </node>
+                              </node>
+                              <node concept="Xl_RD" id="6gwSC6lP$WI" role="3uHU7w">
+                                <property role="Xl_RC" value="function updateTransform() { svg.style.transform = `translate(${panX}px, ${panY}px) scale(${scale})`; }" />
+                              </node>
+                            </node>
+                            <node concept="Xl_RD" id="6H_0eGd_dsk" role="3uHU7w">
+                              <property role="Xl_RC" value="let lastCursor = '';" />
+                            </node>
+                          </node>
+                        </node>
+                        <node concept="Xl_RD" id="6H_0eGd_eaC" role="3uHU7w">
+                          <property role="Xl_RC" value="const isLink = !!e.target.closest('a');" />
+                        </node>
+                      </node>
+                      <node concept="Xl_RD" id="6H_0eGd_hZT" role="3uHU7w">
+                        <property role="Xl_RC" value="const next = isLink ? 'hand' : 'default';" />
+                      </node>
+                    </node>
+                    <node concept="Xl_RD" id="6H_0eGd_j6B" role="3uHU7w">
+                      <property role="Xl_RC" value="if (next !== lastCursor) {" />
+                    </node>
+                  </node>
+                  <node concept="Xl_RD" id="6H_0eGd_nxs" role="3uHU7w">
+                    <property role="Xl_RC" value="lastCursor = next;" />
+                  </node>
+                </node>
+                <node concept="Xl_RD" id="6H_0eGd_pXA" role="3uHU7w">
+                  <property role="Xl_RC" value="window.location.href = 'https://mps.local/__cursor/' + next;" />
+                </node>
+              </node>
             </node>
           </node>
         </node>
@@ -1958,13 +1977,212 @@
                             </node>
                           </node>
                         </node>
-                        <node concept="2xdQw9" id="6NgVmTsI$I$" role="3cqZAp">
-                          <node concept="3cpWs3" id="6NgVmTsIALK" role="9lYJi">
-                            <node concept="37vLTw" id="6NgVmTsIBg7" role="3uHU7w">
-                              <ref role="3cqZAo" node="6NgVmTsGt9Y" resolve="url" />
+                        <node concept="3clFbJ" id="6H_0eGd_GpA" role="3cqZAp">
+                          <node concept="3clFbS" id="6H_0eGd_GpC" role="3clFbx">
+                            <node concept="3cpWs8" id="6H_0eGd_OCC" role="3cqZAp">
+                              <node concept="3cpWsn" id="6H_0eGd_OCB" role="3cpWs9">
+                                <property role="TrG5h" value="mode" />
+                                <node concept="17QB3L" id="6H_0eGd_Qpk" role="1tU5fm" />
+                                <node concept="2OqwBi" id="6H_0eGd_Pw5" role="33vP2m">
+                                  <node concept="37vLTw" id="6H_0eGd_P6m" role="2Oq$k0">
+                                    <ref role="3cqZAo" node="6NgVmTsGt9Y" resolve="url" />
+                                  </node>
+                                  <node concept="liA8E" id="6H_0eGd_Pw6" role="2OqNvi">
+                                    <ref role="37wK5l" to="wyt6:~String.substring(int)" resolve="substring" />
+                                    <node concept="2OqwBi" id="6H_0eGd_PN5" role="37wK5m">
+                                      <node concept="10M0yZ" id="6H_0eGd_UGD" role="2Oq$k0">
+                                        <ref role="3cqZAo" to="hx3s:6H_0eGd_DB1" resolve="MPS_PREFIX_CURSOR" />
+                                        <ref role="1PxDUh" to="hx3s:1q2upzjRc8c" resolve="PedanticUtil" />
+                                      </node>
+                                      <node concept="liA8E" id="6H_0eGd_PN6" role="2OqNvi">
+                                        <ref role="37wK5l" to="wyt6:~String.length()" resolve="length" />
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
                             </node>
-                            <node concept="Xl_RD" id="6NgVmTsI$IA" role="3uHU7B">
-                              <property role="Xl_RC" value="Trying to navigate to: " />
+                            <node concept="3cpWs8" id="6H_0eGdAmoG" role="3cqZAp">
+                              <node concept="3cpWsn" id="6H_0eGdAmoH" role="3cpWs9">
+                                <property role="TrG5h" value="c" />
+                                <node concept="3uibUv" id="6H_0eGdAmoI" role="1tU5fm">
+                                  <ref role="3uigEE" to="z60i:~Cursor" resolve="Cursor" />
+                                </node>
+                                <node concept="2YIFZM" id="6H_0eGdApdG" role="33vP2m">
+                                  <ref role="37wK5l" to="z60i:~Cursor.getDefaultCursor()" resolve="getDefaultCursor" />
+                                  <ref role="1Pybhc" to="z60i:~Cursor" resolve="Cursor" />
+                                </node>
+                              </node>
+                            </node>
+                            <node concept="3KaCP$" id="6H_0eGdAbXj" role="3cqZAp">
+                              <node concept="37vLTw" id="6H_0eGdAcMa" role="3KbGdf">
+                                <ref role="3cqZAo" node="6H_0eGd_OCB" resolve="mode" />
+                              </node>
+                              <node concept="3KbdKl" id="6H_0eGdAdiD" role="3KbHQx">
+                                <node concept="Xl_RD" id="6H_0eGdAf07" role="3Kbmr1">
+                                  <property role="Xl_RC" value="hand" />
+                                </node>
+                                <node concept="3clFbS" id="6H_0eGdAgRd" role="3Kbo56">
+                                  <node concept="3clFbF" id="6H_0eGdAh5Q" role="3cqZAp">
+                                    <node concept="37vLTI" id="6H_0eGdAqEE" role="3clFbG">
+                                      <node concept="37vLTw" id="6H_0eGdArp3" role="37vLTJ">
+                                        <ref role="3cqZAo" node="6H_0eGdAmoH" resolve="c" />
+                                      </node>
+                                      <node concept="2YIFZM" id="6H_0eGdAh5S" role="37vLTx">
+                                        <ref role="1Pybhc" to="z60i:~Cursor" resolve="Cursor" />
+                                        <ref role="37wK5l" to="z60i:~Cursor.getPredefinedCursor(int)" resolve="getPredefinedCursor" />
+                                        <node concept="10M0yZ" id="6H_0eGdAh5T" role="37wK5m">
+                                          <ref role="1PxDUh" to="z60i:~Cursor" resolve="Cursor" />
+                                          <ref role="3cqZAo" to="z60i:~Cursor.HAND_CURSOR" resolve="HAND_CURSOR" />
+                                        </node>
+                                      </node>
+                                    </node>
+                                  </node>
+                                  <node concept="3zACq4" id="6H_0eGdAicE" role="3cqZAp" />
+                                </node>
+                              </node>
+                              <node concept="3KbdKl" id="6H_0eGdArBi" role="3KbHQx">
+                                <node concept="Xl_RD" id="6H_0eGdArWQ" role="3Kbmr1">
+                                  <property role="Xl_RC" value="move" />
+                                </node>
+                                <node concept="3clFbS" id="6H_0eGdAsDz" role="3Kbo56">
+                                  <node concept="3clFbF" id="6H_0eGdAvlq" role="3cqZAp">
+                                    <node concept="37vLTI" id="6H_0eGdAweW" role="3clFbG">
+                                      <node concept="2YIFZM" id="6H_0eGdAxEa" role="37vLTx">
+                                        <ref role="37wK5l" to="z60i:~Cursor.getPredefinedCursor(int)" resolve="getPredefinedCursor" />
+                                        <ref role="1Pybhc" to="z60i:~Cursor" resolve="Cursor" />
+                                        <node concept="10M0yZ" id="6H_0eGdAzJM" role="37wK5m">
+                                          <ref role="3cqZAo" to="z60i:~Cursor.MOVE_CURSOR" resolve="MOVE_CURSOR" />
+                                          <ref role="1PxDUh" to="z60i:~Cursor" resolve="Cursor" />
+                                        </node>
+                                      </node>
+                                      <node concept="37vLTw" id="6H_0eGdAvll" role="37vLTJ">
+                                        <ref role="3cqZAo" node="6H_0eGdAmoH" resolve="c" />
+                                      </node>
+                                    </node>
+                                  </node>
+                                  <node concept="3zACq4" id="6H_0eGdA_lp" role="3cqZAp" />
+                                </node>
+                              </node>
+                              <node concept="3clFbS" id="6H_0eGdALuh" role="3Kb1Dw">
+                                <node concept="2xdQw9" id="6H_0eGdAMwf" role="3cqZAp">
+                                  <property role="2xdLsb" value="gZ5fh_4/error" />
+                                  <node concept="3cpWs3" id="6H_0eGdAPb1" role="9lYJi">
+                                    <node concept="37vLTw" id="6H_0eGdAQcm" role="3uHU7w">
+                                      <ref role="3cqZAo" node="6H_0eGd_OCB" resolve="mode" />
+                                    </node>
+                                    <node concept="Xl_RD" id="6H_0eGdAMwh" role="3uHU7B">
+                                      <property role="Xl_RC" value="Don't know how to handle: " />
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                              <node concept="3KbdKl" id="6H_0eGdBgNz" role="3KbHQx">
+                                <node concept="Xl_RD" id="6H_0eGdBh9W" role="3Kbmr1">
+                                  <property role="Xl_RC" value="default" />
+                                </node>
+                                <node concept="3clFbS" id="6H_0eGdBhC3" role="3Kbo56">
+                                  <node concept="3clFbF" id="6H_0eGdBloF" role="3cqZAp">
+                                    <node concept="37vLTI" id="6H_0eGdBmbB" role="3clFbG">
+                                      <node concept="37vLTw" id="6H_0eGdBloD" role="37vLTJ">
+                                        <ref role="3cqZAo" node="6H_0eGdAmoH" resolve="c" />
+                                      </node>
+                                      <node concept="2YIFZM" id="6H_0eGdBmqP" role="37vLTx">
+                                        <ref role="37wK5l" to="z60i:~Cursor.getDefaultCursor()" resolve="getDefaultCursor" />
+                                        <ref role="1Pybhc" to="z60i:~Cursor" resolve="Cursor" />
+                                      </node>
+                                    </node>
+                                  </node>
+                                  <node concept="3zACq4" id="6H_0eGdBjBl" role="3cqZAp" />
+                                </node>
+                              </node>
+                            </node>
+                            <node concept="3clFbH" id="6H_0eGdAj46" role="3cqZAp" />
+                            <node concept="3clFbF" id="6H_0eGd_OCR" role="3cqZAp">
+                              <node concept="2YIFZM" id="6H_0eGd_PcM" role="3clFbG">
+                                <ref role="1Pybhc" to="dxuu:~SwingUtilities" resolve="SwingUtilities" />
+                                <ref role="37wK5l" to="dxuu:~SwingUtilities.invokeLater(java.lang.Runnable)" resolve="invokeLater" />
+                                <node concept="1bVj0M" id="6H_0eGd_PcN" role="37wK5m">
+                                  <node concept="3clFbS" id="6H_0eGd_PcO" role="1bW5cS">
+                                    <node concept="9aQIb" id="6H_0eGd_PcP" role="3cqZAp">
+                                      <node concept="3clFbS" id="6H_0eGd_PcQ" role="9aQI4">
+                                        <node concept="3clFbF" id="6H_0eGd_Ybq" role="3cqZAp">
+                                          <node concept="2OqwBi" id="6H_0eGdA1rG" role="3clFbG">
+                                            <node concept="2OqwBi" id="6H_0eGd_ZTQ" role="2Oq$k0">
+                                              <node concept="2OqwBi" id="6H_0eGd_YZ1" role="2Oq$k0">
+                                                <node concept="2WthIp" id="6H_0eGd_Ybp" role="2Oq$k0" />
+                                                <node concept="2BZ7hE" id="6H_0eGd_ZnH" role="2OqNvi">
+                                                  <ref role="2WH_rO" node="6gwSC6lOsDX" resolve="sharedBrowser" />
+                                                </node>
+                                              </node>
+                                              <node concept="liA8E" id="6H_0eGdA0WO" role="2OqNvi">
+                                                <ref role="37wK5l" to="i5ca:~JBCefBrowser.getComponent()" resolve="getComponent" />
+                                              </node>
+                                            </node>
+                                            <node concept="liA8E" id="6H_0eGdA2Pe" role="2OqNvi">
+                                              <ref role="37wK5l" to="z60i:~Component.setCursor(java.awt.Cursor)" resolve="setCursor" />
+                                              <node concept="37vLTw" id="6H_0eGdA3oQ" role="37wK5m">
+                                                <ref role="3cqZAo" node="6H_0eGdAmoH" resolve="c" />
+                                              </node>
+                                            </node>
+                                          </node>
+                                        </node>
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                            <node concept="3cpWs6" id="6H_0eGd_OD5" role="3cqZAp">
+                              <node concept="3clFbT" id="6H_0eGd_OD6" role="3cqZAk">
+                                <property role="3clFbU" value="true" />
+                              </node>
+                            </node>
+                            <node concept="3SKdUt" id="6H_0eGd_OD7" role="3cqZAp">
+                              <node concept="1PaTwC" id="6H_0eGd_OD8" role="1aUNEU">
+                                <node concept="3oM_SD" id="6H_0eGd_ODa" role="1PaTwD">
+                                  <property role="3oM_SC" value="Cancel" />
+                                </node>
+                                <node concept="3oM_SD" id="6H_0eGd_ODb" role="1PaTwD">
+                                  <property role="3oM_SC" value="navigation" />
+                                </node>
+                                <node concept="3oM_SD" id="6H_0eGd_ODc" role="1PaTwD">
+                                  <property role="3oM_SC" value="so" />
+                                </node>
+                                <node concept="3oM_SD" id="6H_0eGd_ODd" role="1PaTwD">
+                                  <property role="3oM_SC" value="the" />
+                                </node>
+                                <node concept="3oM_SD" id="6H_0eGd_ODe" role="1PaTwD">
+                                  <property role="3oM_SC" value="diagram" />
+                                </node>
+                                <node concept="3oM_SD" id="6H_0eGd_ODf" role="1PaTwD">
+                                  <property role="3oM_SC" value="stays" />
+                                </node>
+                                <node concept="3oM_SD" id="6H_0eGd_ODg" role="1PaTwD">
+                                  <property role="3oM_SC" value="intact" />
+                                </node>
+                              </node>
+                            </node>
+                            <node concept="3clFbH" id="6H_0eGd_GpB" role="3cqZAp" />
+                          </node>
+                          <node concept="1Wc70l" id="6H_0eGd_Jr0" role="3clFbw">
+                            <node concept="2OqwBi" id="6H_0eGd_KFx" role="3uHU7w">
+                              <node concept="37vLTw" id="6H_0eGd_JU6" role="2Oq$k0">
+                                <ref role="3cqZAo" node="6NgVmTsGt9Y" resolve="url" />
+                              </node>
+                              <node concept="liA8E" id="6H_0eGd_Mrz" role="2OqNvi">
+                                <ref role="37wK5l" to="wyt6:~String.startsWith(java.lang.String)" resolve="startsWith" />
+                                <node concept="10M0yZ" id="6H_0eGd_OdX" role="37wK5m">
+                                  <ref role="3cqZAo" to="hx3s:6H_0eGd_DB1" resolve="MPS_PREFIX_CURSOR" />
+                                  <ref role="1PxDUh" to="hx3s:1q2upzjRc8c" resolve="PedanticUtil" />
+                                </node>
+                              </node>
+                            </node>
+                            <node concept="3y3z36" id="6H_0eGd_HXi" role="3uHU7B">
+                              <node concept="37vLTw" id="6H_0eGd_GTS" role="3uHU7B">
+                                <ref role="3cqZAo" node="6NgVmTsGt9Y" resolve="url" />
+                              </node>
+                              <node concept="10Nm6u" id="6H_0eGd_ION" role="3uHU7w" />
                             </node>
                           </node>
                         </node>
@@ -1990,16 +2208,6 @@
                                       </node>
                                     </node>
                                   </node>
-                                </node>
-                              </node>
-                            </node>
-                            <node concept="2xdQw9" id="6NgVmTsID4f" role="3cqZAp">
-                              <node concept="3cpWs3" id="6NgVmTsIEB9" role="9lYJi">
-                                <node concept="37vLTw" id="6NgVmTsIFcU" role="3uHU7w">
-                                  <ref role="3cqZAo" node="6NgVmTsGAej" resolve="serialisedRef" />
-                                </node>
-                                <node concept="Xl_RD" id="6NgVmTsID4h" role="3uHU7B">
-                                  <property role="Xl_RC" value="Navigating to: " />
                                 </node>
                               </node>
                             </node>

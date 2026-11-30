@@ -703,6 +703,15 @@
         <property role="Xl_RC" value="https://mps.local/" />
       </node>
     </node>
+    <node concept="Wx3nA" id="6H_0eGd_DB1" role="jymVt">
+      <property role="TrG5h" value="MPS_PREFIX_CURSOR" />
+      <property role="3TUv4t" value="true" />
+      <node concept="3Tm1VV" id="6H_0eGd_DB2" role="1B3o_S" />
+      <node concept="17QB3L" id="6H_0eGd_DB3" role="1tU5fm" />
+      <node concept="Xl_RD" id="6H_0eGd_DB4" role="33vP2m">
+        <property role="Xl_RC" value="https://mps.local/__cursor/" />
+      </node>
+    </node>
     <node concept="2tJIrI" id="6okA5LUew2J" role="jymVt" />
     <node concept="2YIFZL" id="6NgVmTsDJ1Q" role="jymVt">
       <property role="TrG5h" value="createNavigationLinkWithLabel" />
