@@ -171,6 +171,14 @@
       <property role="20lbJX" value="fLJekj4/_1" />
       <ref role="20lvS9" node="6NgVmTsBiqr" resolve="PlantUMLClass" />
     </node>
+    <node concept="1TJgyi" id="6H_0eGdNBD2" role="1TKVEl">
+      <property role="IQ2nx" value="7738592544255015490" />
+      <property role="TrG5h" value="isAggregation" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+    </node>
+    <node concept="PrWs8" id="6H_0eGdOxJI" role="PzmwI">
+      <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
+    </node>
   </node>
   <node concept="1TIwiD" id="6NgVmTsC2pI">
     <property role="EcuMT" value="7841028009508218478" />

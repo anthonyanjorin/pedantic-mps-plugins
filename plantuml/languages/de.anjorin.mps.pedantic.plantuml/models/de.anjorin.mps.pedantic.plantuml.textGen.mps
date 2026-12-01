@@ -534,6 +534,19 @@
             </node>
           </node>
         </node>
+        <node concept="3SKdUt" id="6H_0eGdPv6_" role="3cqZAp">
+          <node concept="1PaTwC" id="6H_0eGdPv6A" role="1aUNEU">
+            <node concept="3oM_SD" id="6H_0eGdPv6B" role="1PaTwD">
+              <property role="3oM_SC" value="TODO:" />
+            </node>
+            <node concept="3oM_SD" id="6H_0eGdPv9B" role="1PaTwD">
+              <property role="3oM_SC" value="handle" />
+            </node>
+            <node concept="3oM_SD" id="6H_0eGdPva2" role="1PaTwD">
+              <property role="3oM_SC" value="assocs" />
+            </node>
+          </node>
+        </node>
         <node concept="lc7rE" id="6NgVmTsDK$W" role="3cqZAp">
           <node concept="la8eA" id="6NgVmTsDKC6" role="lcghm">
             <property role="lacIc" value=" {" />
@@ -543,6 +556,22 @@
         <node concept="lc7rE" id="6NgVmTsDKHU" role="3cqZAp">
           <node concept="la8eA" id="6NgVmTsDKL4" role="lcghm">
             <property role="lacIc" value="}" />
+          </node>
+          <node concept="l8MVK" id="6H_0eGdGX5J" role="lcghm" />
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="WtQ9Q" id="6H_0eGdPuVk">
+    <property role="3GE5qa" value="diagrams.classDiagrams" />
+    <ref role="WuzLi" to="31f4:6NgVmTsBiqs" resolve="PlantUMLAssociation" />
+    <node concept="11bSqf" id="6H_0eGdPuVl" role="11c4hB">
+      <node concept="3clFbS" id="6H_0eGdPuVm" role="2VODD2">
+        <node concept="3SKdUt" id="6H_0eGdPuVJ" role="3cqZAp">
+          <node concept="1PaTwC" id="6H_0eGdPuVK" role="1aUNEU">
+            <node concept="3oM_SD" id="6H_0eGdPuVL" role="1PaTwD">
+              <property role="3oM_SC" value="TODO" />
+            </node>
           </node>
         </node>
       </node>
