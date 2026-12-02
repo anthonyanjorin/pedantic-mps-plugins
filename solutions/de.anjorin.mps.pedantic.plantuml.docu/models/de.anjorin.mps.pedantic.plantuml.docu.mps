@@ -1366,13 +1366,10 @@
                 <property role="3fT77I" value="-" />
               </node>
               <node concept="3fT77D" id="3XyRImWhu$m" role="3f6BbQ">
-                <property role="3fT77I" value="Full" />
+                <property role="3fT77I" value="Direct" />
               </node>
               <node concept="3fT77D" id="3XyRImWhuzJ" role="3f6BbQ">
-                <property role="3fT77I" value="super" />
-              </node>
-              <node concept="3fT77D" id="3XyRImWhuzK" role="3f6BbQ">
-                <property role="3fT77I" value="path" />
+                <property role="3fT77I" value="supers" />
               </node>
               <node concept="3fT77D" id="3XyRImWhuzL" role="3f6BbQ">
                 <property role="3fT77I" value="of" />

@@ -11,6 +11,16 @@
   </imports>
   <registry>
     <language id="c72da2b9-7cce-4447-8389-f407dc1158b7" name="jetbrains.mps.lang.structure">
+      <concept id="3348158742936976480" name="jetbrains.mps.lang.structure.structure.EnumerationMemberDeclaration" flags="ng" index="25R33">
+        <property id="1421157252384165432" name="memberId" index="3tVfz5" />
+      </concept>
+      <concept id="3348158742936976479" name="jetbrains.mps.lang.structure.structure.EnumerationDeclaration" flags="ng" index="25R3W">
+        <reference id="1075010451642646892" name="defaultMember" index="1H5jkz" />
+        <child id="3348158742936976577" name="members" index="25R1y" />
+      </concept>
+      <concept id="1082978164218" name="jetbrains.mps.lang.structure.structure.DataTypeDeclaration" flags="ng" index="AxPO6">
+        <property id="7791109065626895363" name="datatypeId" index="3F6X1D" />
+      </concept>
       <concept id="1169125787135" name="jetbrains.mps.lang.structure.structure.AbstractConceptDeclaration" flags="ig" index="PkWjJ">
         <property id="6714410169261853888" name="conceptId" index="EcuMT" />
         <property id="4628067390765907488" name="conceptShortDescription" index="R4oN_" />
@@ -130,9 +140,9 @@
     <node concept="1TJgyj" id="6NgVmTsBiqu" role="1TKVEi">
       <property role="IQ2ns" value="7841028009508021918" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <property role="20kJfa" value="assocs" />
+      <property role="20kJfa" value="connections" />
       <property role="20lbJX" value="fLJekj5/_0__n" />
-      <ref role="20lvS9" node="6NgVmTsBiqs" resolve="PlantUMLAssociation" />
+      <ref role="20lvS9" node="6NgVmTsBiqs" resolve="PlantUMLLink" />
     </node>
   </node>
   <node concept="1TIwiD" id="6NgVmTsBiqr">
@@ -157,7 +167,7 @@
   <node concept="1TIwiD" id="6NgVmTsBiqs">
     <property role="EcuMT" value="7841028009508021916" />
     <property role="3GE5qa" value="diagrams.classDiagrams" />
-    <property role="TrG5h" value="PlantUMLAssociation" />
+    <property role="TrG5h" value="PlantUMLLink" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="6NgVmTsBiqv" role="1TKVEi">
       <property role="IQ2ns" value="7841028009508021919" />
@@ -173,8 +183,8 @@
     </node>
     <node concept="1TJgyi" id="6H_0eGdNBD2" role="1TKVEl">
       <property role="IQ2nx" value="7738592544255015490" />
-      <property role="TrG5h" value="isAggregation" />
-      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
+      <property role="TrG5h" value="type" />
+      <ref role="AX2Wp" node="tcx2VLoArm" resolve="PlantUMLLinkType" />
     </node>
     <node concept="PrWs8" id="6H_0eGdOxJI" role="PzmwI">
       <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
@@ -201,6 +211,24 @@
       <property role="20kJfa" value="subPackages" />
       <property role="20lbJX" value="fLJekj5/_0__n" />
       <ref role="20lvS9" node="6NgVmTsC2pI" resolve="PlantUMLPackage" />
+    </node>
+  </node>
+  <node concept="25R3W" id="tcx2VLoArm">
+    <property role="3F6X1D" value="525940593648625366" />
+    <property role="3GE5qa" value="diagrams.classDiagrams" />
+    <property role="TrG5h" value="PlantUMLLinkType" />
+    <ref role="1H5jkz" node="tcx2VLoArp" resolve="REFERENCE" />
+    <node concept="25R33" id="tcx2VLoArn" role="25R1y">
+      <property role="3tVfz5" value="525940593648625367" />
+      <property role="TrG5h" value="AGGREGATION" />
+    </node>
+    <node concept="25R33" id="tcx2VLoAro" role="25R1y">
+      <property role="3tVfz5" value="525940593648625368" />
+      <property role="TrG5h" value="INHERITANCE" />
+    </node>
+    <node concept="25R33" id="tcx2VLoArp" role="25R1y">
+      <property role="3tVfz5" value="525940593648625369" />
+      <property role="TrG5h" value="REFERENCE" />
     </node>
   </node>
 </model>
