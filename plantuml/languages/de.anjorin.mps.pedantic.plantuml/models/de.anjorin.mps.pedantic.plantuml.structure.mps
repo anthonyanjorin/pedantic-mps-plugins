@@ -72,6 +72,13 @@
     <property role="TrG5h" value="IVisualisable" />
     <property role="R4oN_" value="Can be visualised via a plantuml string" />
     <property role="3GE5qa" value="visualisers" />
+    <node concept="1TJgyj" id="7abK3lcqlg3" role="1TKVEi">
+      <property role="IQ2ns" value="8253902077234336771" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="foci" />
+      <property role="20lbJX" value="fLJekj5/_0__n" />
+      <ref role="20lvS9" node="7abK3lcqlfX" resolve="Focus" />
+    </node>
   </node>
   <node concept="1TIwiD" id="1q2upzjV24g">
     <property role="EcuMT" value="1621992513104257296" />
@@ -91,12 +98,6 @@
     <property role="TrG5h" value="MetamodelVisualiser" />
     <property role="3GE5qa" value="visualisers" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
-    <node concept="1TJgyj" id="3XyRImWgzBK" role="1TKVEi">
-      <property role="IQ2ns" value="4567458050394438128" />
-      <property role="20kJfa" value="selectedNode" />
-      <property role="20lbJX" value="fLJekj4/_1" />
-      <ref role="20lvS9" to="tpce:h0PkWnZ" resolve="AbstractConceptDeclaration" />
-    </node>
     <node concept="PrWs8" id="3XyRImWgsGj" role="PzmwI">
       <ref role="PrY4T" node="1q2upzjUVF7" resolve="IVisualisable" />
     </node>
@@ -117,12 +118,6 @@
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="PrWs8" id="3XyRImWh9P7" role="PzmwI">
       <ref role="PrY4T" node="1q2upzjUVF7" resolve="IVisualisable" />
-    </node>
-    <node concept="1TJgyj" id="3XyRImWhdFt" role="1TKVEi">
-      <property role="IQ2ns" value="4567458050394610397" />
-      <property role="20kJfa" value="selectedNode" />
-      <property role="20lbJX" value="fLJekj4/_1" />
-      <ref role="20lvS9" to="tpck:gw2VY9q" resolve="BaseConcept" />
     </node>
   </node>
   <node concept="1TIwiD" id="6NgVmTsBiqp">
@@ -229,6 +224,17 @@
     <node concept="25R33" id="tcx2VLoArp" role="25R1y">
       <property role="3tVfz5" value="525940593648625369" />
       <property role="TrG5h" value="REFERENCE" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="7abK3lcqlfX">
+    <property role="EcuMT" value="8253902077234336765" />
+    <property role="TrG5h" value="Focus" />
+    <property role="3GE5qa" value="visualisers" />
+    <node concept="1TJgyj" id="7abK3lcqlfY" role="1TKVEi">
+      <property role="20lbJX" value="fLJekj4/1" />
+      <property role="IQ2ns" value="8253902077234336766" />
+      <property role="20kJfa" value="target" />
+      <ref role="20lvS9" to="tpck:gw2VY9q" resolve="BaseConcept" />
     </node>
   </node>
 </model>
