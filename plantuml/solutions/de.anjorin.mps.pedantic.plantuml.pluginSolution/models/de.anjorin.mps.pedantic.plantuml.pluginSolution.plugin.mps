@@ -191,6 +191,7 @@
         <reference id="1144433057691" name="classifier" index="1PxDUh" />
       </concept>
       <concept id="1070534058343" name="jetbrains.mps.baseLanguage.structure.NullLiteral" flags="nn" index="10Nm6u" />
+      <concept id="1070534370425" name="jetbrains.mps.baseLanguage.structure.IntegerType" flags="in" index="10Oyi0" />
       <concept id="1070534644030" name="jetbrains.mps.baseLanguage.structure.BooleanType" flags="in" index="10P_77" />
       <concept id="1070534934090" name="jetbrains.mps.baseLanguage.structure.CastExpression" flags="nn" index="10QFUN">
         <child id="1070534934091" name="type" index="10QFUM" />
@@ -370,6 +371,7 @@
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1133920641626" name="jetbrains.mps.lang.core.structure.BaseConcept" flags="ng" index="2VYdi">
+        <property id="1193676396447" name="virtualPackage" index="3GE5qa" />
         <child id="5169995583184591170" name="smodelAttribute" index="lGtFl" />
       </concept>
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
@@ -405,6 +407,8 @@
       <concept id="1227022210526" name="jetbrains.mps.baseLanguage.collections.structure.ClearAllElementsOperation" flags="nn" index="2Kehj3" />
       <concept id="1160600644654" name="jetbrains.mps.baseLanguage.collections.structure.ListCreatorWithInit" flags="nn" index="Tc6Ow" />
       <concept id="1160612413312" name="jetbrains.mps.baseLanguage.collections.structure.AddElementOperation" flags="nn" index="TSZUe" />
+      <concept id="1171391069720" name="jetbrains.mps.baseLanguage.collections.structure.GetIndexOfOperation" flags="nn" index="2WmjW8" />
+      <concept id="1162934736510" name="jetbrains.mps.baseLanguage.collections.structure.GetElementOperation" flags="nn" index="34jXtK" />
       <concept id="1197683403723" name="jetbrains.mps.baseLanguage.collections.structure.MapType" flags="in" index="3rvAFt">
         <child id="1197683466920" name="keyType" index="3rvQeY" />
         <child id="1197683475734" name="valueType" index="3rvSg0" />
@@ -432,6 +436,7 @@
     <property role="1WHSii" value="Visualise the Current Selection" />
     <property role="2YLI8m" value="6u2MFnph2yg/read" />
     <property role="ngHcd" value="C" />
+    <property role="3GE5qa" value="actions" />
     <node concept="2XrIbr" id="1q2upzjQHAc" role="32lrUH">
       <property role="TrG5h" value="visualiseNodeInConcreteSyntax" />
       <node concept="3Tqbb2" id="1q2upzjQWxU" role="3clF45">
@@ -779,6 +784,16 @@
             </node>
           </node>
         </node>
+        <node concept="3clFbF" id="7abK3lcP6H7" role="3cqZAp">
+          <node concept="2OqwBi" id="7abK3lcP6UT" role="3clFbG">
+            <node concept="37vLTw" id="7abK3lcP6H5" role="2Oq$k0">
+              <ref role="3cqZAo" node="1q2upzjPKPL" resolve="plantUMLTool" />
+            </node>
+            <node concept="2XshWL" id="7abK3lcP7nK" role="2OqNvi">
+              <ref role="2WH_rO" node="7abK3lcOZQL" resolve="chooseFirstTab" />
+            </node>
+          </node>
+        </node>
       </node>
     </node>
     <node concept="mfpdH" id="1q2upzjPHo4" role="med8o" />
@@ -993,6 +1008,18 @@
       <property role="TrG5h" value="updateContents" />
       <node concept="3cqZAl" id="6gwSC6lPaFm" role="3clF45" />
       <node concept="3clFbS" id="6gwSC6lPak9" role="3clF47">
+        <node concept="3cpWs8" id="7abK3lcQsgl" role="3cqZAp">
+          <node concept="3cpWsn" id="7abK3lcQsgo" role="3cpWs9">
+            <property role="TrG5h" value="oldTabIndex" />
+            <node concept="10Oyi0" id="7abK3lcQsgj" role="1tU5fm" />
+            <node concept="2OqwBi" id="7abK3lcQsHI" role="33vP2m">
+              <node concept="2WthIp" id="7abK3lcQsv9" role="2Oq$k0" />
+              <node concept="2BZ7hE" id="7abK3lcQta$" role="2OqNvi">
+                <ref role="2WH_rO" node="7abK3lcPmH9" resolve="currentTabIndex" />
+              </node>
+            </node>
+          </node>
+        </node>
         <node concept="3clFbF" id="6gwSC6lPbQF" role="3cqZAp">
           <node concept="2OqwBi" id="6gwSC6lPbQ_" role="3clFbG">
             <node concept="2WthIp" id="6gwSC6lPbQC" role="2Oq$k0" />
@@ -1075,35 +1102,15 @@
             </node>
           </node>
         </node>
-        <node concept="3SKdUt" id="6NgVmTs_RZE" role="3cqZAp">
-          <node concept="1PaTwC" id="6NgVmTs_RZF" role="1aUNEU">
-            <node concept="3oM_SD" id="6NgVmTs_RZG" role="1PaTwD">
-              <property role="3oM_SC" value="Choose" />
+        <node concept="3clFbF" id="7abK3lcQtyl" role="3cqZAp">
+          <node concept="37vLTI" id="7abK3lcQwDB" role="3clFbG">
+            <node concept="37vLTw" id="7abK3lcQwRD" role="37vLTx">
+              <ref role="3cqZAo" node="7abK3lcQsgo" resolve="oldTabIndex" />
             </node>
-            <node concept="3oM_SD" id="6NgVmTs_S3W" role="1PaTwD">
-              <property role="3oM_SC" value="the" />
-            </node>
-            <node concept="3oM_SD" id="6NgVmTs_S3Y" role="1PaTwD">
-              <property role="3oM_SC" value="first" />
-            </node>
-            <node concept="3oM_SD" id="6NgVmTs_S4f" role="1PaTwD">
-              <property role="3oM_SC" value="tab" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="6NgVmTs_Bly" role="3cqZAp">
-          <node concept="2OqwBi" id="6NgVmTs_FPU" role="3clFbG">
-            <node concept="2WthIp" id="6NgVmTs_FB_" role="2Oq$k0" />
-            <node concept="liA8E" id="6NgVmTs_FYb" role="2OqNvi">
-              <ref role="37wK5l" to="71xd:~BaseTool.setSelectedComponent(javax.swing.JComponent)" resolve="setSelectedComponent" />
-              <node concept="2OqwBi" id="6NgVmTs_HNL" role="37wK5m">
-                <node concept="2OqwBi" id="6NgVmTs_GuD" role="2Oq$k0">
-                  <node concept="2WthIp" id="6NgVmTs_GuG" role="2Oq$k0" />
-                  <node concept="2BZ7hE" id="6NgVmTs_GuI" role="2OqNvi">
-                    <ref role="2WH_rO" node="6gwSC6lP45$" resolve="activeTabs" />
-                  </node>
-                </node>
-                <node concept="1uHKPH" id="6NgVmTs_Jng" role="2OqNvi" />
+            <node concept="2OqwBi" id="7abK3lcQtL3" role="37vLTJ">
+              <node concept="2WthIp" id="7abK3lcQtyj" role="2Oq$k0" />
+              <node concept="2BZ7hE" id="7abK3lcQuKy" role="2OqNvi">
+                <ref role="2WH_rO" node="7abK3lcPmH9" resolve="currentTabIndex" />
               </node>
             </node>
           </node>
@@ -1116,6 +1123,74 @@
           <ref role="ehGHo" to="31f4:1q2upzjV24g" resolve="PlantUMLDiagramSet" />
         </node>
       </node>
+    </node>
+    <node concept="2XrIbr" id="7abK3lcOZQL" role="2XNbBy">
+      <property role="TrG5h" value="chooseFirstTab" />
+      <node concept="3cqZAl" id="7abK3lcP3CD" role="3clF45" />
+      <node concept="3clFbS" id="7abK3lcOZQN" role="3clF47">
+        <node concept="3clFbF" id="6NgVmTs_Bly" role="3cqZAp">
+          <node concept="2OqwBi" id="6NgVmTs_FPU" role="3clFbG">
+            <node concept="2WthIp" id="7abK3lcP3PW" role="2Oq$k0" />
+            <node concept="liA8E" id="6NgVmTs_FYb" role="2OqNvi">
+              <ref role="37wK5l" to="71xd:~BaseTool.setSelectedComponent(javax.swing.JComponent)" resolve="setSelectedComponent" />
+              <node concept="2OqwBi" id="6NgVmTs_HNL" role="37wK5m">
+                <node concept="2OqwBi" id="6NgVmTs_GuD" role="2Oq$k0">
+                  <node concept="2WthIp" id="7abK3lcP3RR" role="2Oq$k0" />
+                  <node concept="2BZ7hE" id="6NgVmTs_GuI" role="2OqNvi">
+                    <ref role="2WH_rO" node="6gwSC6lP45$" resolve="activeTabs" />
+                  </node>
+                </node>
+                <node concept="1uHKPH" id="6NgVmTs_Jng" role="2OqNvi" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="7abK3lcP3sk" role="1B3o_S" />
+    </node>
+    <node concept="2XrIbr" id="7abK3lcPL$U" role="2XNbBy">
+      <property role="TrG5h" value="chooseCurrentTab" />
+      <node concept="3cqZAl" id="7abK3lcPOPW" role="3clF45" />
+      <node concept="3clFbS" id="7abK3lcPL$W" role="3clF47">
+        <node concept="2xdQw9" id="7abK3lcQ1z1" role="3cqZAp">
+          <node concept="3cpWs3" id="7abK3lcQ3ar" role="9lYJi">
+            <node concept="2OqwBi" id="7abK3lcQ3uu" role="3uHU7w">
+              <node concept="2WthIp" id="7abK3lcQ3c_" role="2Oq$k0" />
+              <node concept="2BZ7hE" id="7abK3lcQ3Ua" role="2OqNvi">
+                <ref role="2WH_rO" node="7abK3lcPmH9" resolve="currentTabIndex" />
+              </node>
+            </node>
+            <node concept="Xl_RD" id="7abK3lcQ1z3" role="3uHU7B">
+              <property role="Xl_RC" value="Current Tab: " />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="7abK3lcPP3_" role="3cqZAp">
+          <node concept="2OqwBi" id="7abK3lcPPeN" role="3clFbG">
+            <node concept="2WthIp" id="7abK3lcPP3$" role="2Oq$k0" />
+            <node concept="liA8E" id="7abK3lcPQ1p" role="2OqNvi">
+              <ref role="37wK5l" to="71xd:~BaseTool.setSelectedComponent(javax.swing.JComponent)" resolve="setSelectedComponent" />
+              <node concept="2OqwBi" id="7abK3lcPRPP" role="37wK5m">
+                <node concept="2OqwBi" id="7abK3lcPQja" role="2Oq$k0">
+                  <node concept="2WthIp" id="7abK3lcPQ5m" role="2Oq$k0" />
+                  <node concept="2BZ7hE" id="7abK3lcPQBk" role="2OqNvi">
+                    <ref role="2WH_rO" node="6gwSC6lP45$" resolve="activeTabs" />
+                  </node>
+                </node>
+                <node concept="34jXtK" id="7abK3lcPTa3" role="2OqNvi">
+                  <node concept="2OqwBi" id="7abK3lcPTpA" role="25WWJ7">
+                    <node concept="2WthIp" id="7abK3lcPTcJ" role="2Oq$k0" />
+                    <node concept="2BZ7hE" id="7abK3lcPTDv" role="2OqNvi">
+                      <ref role="2WH_rO" node="7abK3lcPmH9" resolve="currentTabIndex" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3Tm1VV" id="7abK3lcPODB" role="1B3o_S" />
     </node>
     <node concept="2XrIbr" id="7abK3lcp5K5" role="2XNbBy">
       <property role="TrG5h" value="setVis" />
@@ -1521,6 +1596,42 @@
                           </node>
                         </node>
                       </node>
+                      <node concept="3clFbF" id="7abK3lcPtW0" role="3cqZAp">
+                        <node concept="37vLTI" id="7abK3lcPAJB" role="3clFbG">
+                          <node concept="2OqwBi" id="7abK3lcPEk4" role="37vLTx">
+                            <node concept="2OqwBi" id="7abK3lcPBV$" role="2Oq$k0">
+                              <node concept="2WthIp" id="7abK3lcPBoI" role="2Oq$k0" />
+                              <node concept="2BZ7hE" id="7abK3lcPCDu" role="2OqNvi">
+                                <ref role="2WH_rO" node="6gwSC6lP45$" resolve="activeTabs" />
+                              </node>
+                            </node>
+                            <node concept="2WmjW8" id="7abK3lcPHlb" role="2OqNvi">
+                              <node concept="37vLTw" id="7abK3lcPHEa" role="25WWJ7">
+                                <ref role="3cqZAo" node="6gwSC6lPDSn" resolve="tabPanel" />
+                              </node>
+                            </node>
+                          </node>
+                          <node concept="2OqwBi" id="7abK3lcPuRY" role="37vLTJ">
+                            <node concept="2WthIp" id="7abK3lcPtVY" role="2Oq$k0" />
+                            <node concept="2BZ7hE" id="7abK3lcPxaM" role="2OqNvi">
+                              <ref role="2WH_rO" node="7abK3lcPmH9" resolve="currentTabIndex" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="2xdQw9" id="7abK3lcQddh" role="3cqZAp">
+                        <node concept="3cpWs3" id="7abK3lcQfJz" role="9lYJi">
+                          <node concept="2OqwBi" id="7abK3lcQjG7" role="3uHU7w">
+                            <node concept="2WthIp" id="7abK3lcQgeM" role="2Oq$k0" />
+                            <node concept="2BZ7hE" id="7abK3lcQkqW" role="2OqNvi">
+                              <ref role="2WH_rO" node="7abK3lcPmH9" resolve="currentTabIndex" />
+                            </node>
+                          </node>
+                          <node concept="Xl_RD" id="7abK3lcQddj" role="3uHU7B">
+                            <property role="Xl_RC" value="Set current tab index to: " />
+                          </node>
+                        </node>
+                      </node>
                     </node>
                   </node>
                 </node>
@@ -1921,6 +2032,14 @@
       <node concept="3Tm6S6" id="7abK3lcp1X$" role="1B3o_S" />
       <node concept="3Tqbb2" id="7abK3lcp5Jt" role="1tU5fm">
         <ref role="ehGHo" to="31f4:1q2upzjUVF7" resolve="IVisualisable" />
+      </node>
+    </node>
+    <node concept="2BZ0e9" id="7abK3lcPmH9" role="2XNbBz">
+      <property role="TrG5h" value="currentTabIndex" />
+      <node concept="3Tm6S6" id="7abK3lcPmHa" role="1B3o_S" />
+      <node concept="10Oyi0" id="7abK3lcPpmf" role="1tU5fm" />
+      <node concept="3cmrfG" id="7abK3lcPpmx" role="33vP2m">
+        <property role="3cmrfH" value="0" />
       </node>
     </node>
     <node concept="2xpIHi" id="6gwSC6lOvav" role="uR5cp">
@@ -2435,6 +2554,7 @@
     <property role="1WHSii" value="Visualise the Current Selection" />
     <property role="2YLI8m" value="6u2MFnph2yg/read" />
     <property role="ngHcd" value="A" />
+    <property role="3GE5qa" value="actions" />
     <node concept="2XrIbr" id="3XyRImWh0z2" role="32lrUH">
       <property role="TrG5h" value="visualiseNodeInAbstractSyntax" />
       <node concept="3Tqbb2" id="3XyRImWh0z3" role="3clF45">
@@ -2587,6 +2707,16 @@
             </node>
           </node>
         </node>
+        <node concept="3clFbF" id="7abK3lcP4K2" role="3cqZAp">
+          <node concept="2OqwBi" id="7abK3lcP4XO" role="3clFbG">
+            <node concept="37vLTw" id="7abK3lcP4K0" role="2Oq$k0">
+              <ref role="3cqZAo" node="6NgVmTsB7FF" resolve="plantUMLTool" />
+            </node>
+            <node concept="2XshWL" id="7abK3lcP5sB" role="2OqNvi">
+              <ref role="2WH_rO" node="7abK3lcOZQL" resolve="chooseFirstTab" />
+            </node>
+          </node>
+        </node>
       </node>
     </node>
     <node concept="mfpdH" id="3XyRImWh0_6" role="med8o" />
@@ -2637,6 +2767,7 @@
     <property role="2uzpH1" value="Add Node to Visualisation" />
     <property role="ngHcd" value="V" />
     <property role="1WHSii" value="Add Node to Visualisation" />
+    <property role="3GE5qa" value="actions" />
     <node concept="1DS2jV" id="7abK3lcpdY7" role="1NuT2Z">
       <property role="TrG5h" value="project" />
       <ref role="1DUlNI" to="qkt:~CommonDataKeys.PROJECT" resolve="PROJECT" />
@@ -2709,6 +2840,16 @@
                   </node>
                 </node>
               </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="7abK3lcPKe9" role="3cqZAp">
+          <node concept="2OqwBi" id="7abK3lcPKrK" role="3clFbG">
+            <node concept="37vLTw" id="7abK3lcPKe7" role="2Oq$k0">
+              <ref role="3cqZAo" node="7abK3lcpOZO" resolve="plantUMLTool" />
+            </node>
+            <node concept="2XshWL" id="7abK3lcPLe6" role="2OqNvi">
+              <ref role="2WH_rO" node="7abK3lcPL$U" resolve="chooseCurrentTab" />
             </node>
           </node>
         </node>
