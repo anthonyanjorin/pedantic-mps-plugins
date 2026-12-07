@@ -1365,19 +1365,19 @@
               <node concept="3fT77D" id="3XyRImWhu$l" role="3f6BbQ">
                 <property role="3fT77I" value="-" />
               </node>
-              <node concept="3fT77D" id="3XyRImWhu$m" role="3f6BbQ">
-                <property role="3fT77I" value="Direct" />
+              <node concept="3fT77D" id="1EvVh0$IiFW" role="3f6BbQ">
+                <property role="3fT77I" value="1-hop" />
               </node>
-              <node concept="3fT77D" id="3XyRImWhuzJ" role="3f6BbQ">
-                <property role="3fT77I" value="supers" />
+              <node concept="3fT77D" id="1EvVh0$IiFY" role="3f6BbQ">
+                <property role="3fT77I" value="neighbourhood" />
               </node>
-              <node concept="3fT77D" id="3XyRImWhuzL" role="3f6BbQ">
+              <node concept="3fT77D" id="1EvVh0$IiFZ" role="3f6BbQ">
                 <property role="3fT77I" value="of" />
               </node>
-              <node concept="3fT77D" id="3XyRImWhuzM" role="3f6BbQ">
+              <node concept="3fT77D" id="1EvVh0$IiG0" role="3f6BbQ">
                 <property role="3fT77I" value="all" />
               </node>
-              <node concept="3fT77D" id="3XyRImWhuzN" role="3f6BbQ">
+              <node concept="3fT77D" id="1EvVh0$IiG1" role="3f6BbQ">
                 <property role="3fT77I" value="foci" />
               </node>
             </node>
@@ -1407,66 +1407,7 @@
             </node>
           </node>
           <node concept="1gCOcu" id="3XyRImWhuzu" role="1gz1_V">
-            <node concept="3f6AUQ" id="3XyRImWhuzO" role="1hXWCf">
-              <node concept="3fT77D" id="3XyRImWhu$n" role="3f6BbQ">
-                <property role="3fT77I" value="-" />
-              </node>
-              <node concept="3fT77D" id="3XyRImWhu$o" role="3f6BbQ">
-                <property role="3fT77I" value="1-hop" />
-              </node>
-              <node concept="3fT77D" id="3XyRImWhuzQ" role="3f6BbQ">
-                <property role="3fT77I" value="neighbourhood" />
-              </node>
-              <node concept="3fT77D" id="3XyRImWhuzR" role="3f6BbQ">
-                <property role="3fT77I" value="of" />
-              </node>
-              <node concept="3fT77D" id="3XyRImWhuzS" role="3f6BbQ">
-                <property role="3fT77I" value="all" />
-              </node>
-              <node concept="3fT77D" id="3XyRImWhuzT" role="3f6BbQ">
-                <property role="3fT77I" value="foci" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="1gz1_T" id="3XyRImWhuz_" role="1gz1_U">
-          <node concept="1gCOcu" id="3XyRImWhuzA" role="1gz1_V">
-            <node concept="3f6AUQ" id="3XyRImWhuzC" role="1hXWCf">
-              <node concept="3fT77D" id="3XyRImWhu$j" role="3f6BbQ">
-                <property role="3fT77I" value="-" />
-              </node>
-              <node concept="3fT77D" id="3XyRImWhu$k" role="3f6BbQ">
-                <property role="3fT77I" value="Properties" />
-              </node>
-              <node concept="3fT77D" id="3XyRImWhuzE" role="3f6BbQ">
-                <property role="3fT77I" value="of" />
-              </node>
-              <node concept="3fT77D" id="3XyRImWhuzF" role="3f6BbQ">
-                <property role="3fT77I" value="all" />
-              </node>
-              <node concept="3fT77D" id="3XyRImWhuzG" role="3f6BbQ">
-                <property role="3fT77I" value="foci" />
-              </node>
-            </node>
-          </node>
-          <node concept="1gCOcu" id="3XyRImWhuzB" role="1gz1_V">
-            <node concept="3f6AUQ" id="3XyRImWhuzU" role="1hXWCf">
-              <node concept="3fT77D" id="3XyRImWhu$p" role="3f6BbQ">
-                <property role="3fT77I" value="-" />
-              </node>
-              <node concept="3fT77D" id="3XyRImWhu$q" role="3f6BbQ">
-                <property role="3fT77I" value="Properties" />
-              </node>
-              <node concept="3fT77D" id="3XyRImWhuzW" role="3f6BbQ">
-                <property role="3fT77I" value="of" />
-              </node>
-              <node concept="3fT77D" id="3XyRImWhuzX" role="3f6BbQ">
-                <property role="3fT77I" value="all" />
-              </node>
-              <node concept="3fT77D" id="3XyRImWhuzY" role="3f6BbQ">
-                <property role="3fT77I" value="foci" />
-              </node>
-            </node>
+            <node concept="3f6AUQ" id="1EvVh0$KFO5" role="1hXWCf" />
           </node>
         </node>
         <node concept="1gz1_T" id="3XyRImWhtyS" role="1gz1_U">
@@ -1635,29 +1576,23 @@
               <node concept="3fT77D" id="3XyRImWhu$S" role="3f6BbQ">
                 <property role="3fT77I" value="All" />
               </node>
-              <node concept="3fT77D" id="3XyRImWhu$T" role="3f6BbQ">
-                <property role="3fT77I" value="nodes" />
-              </node>
-              <node concept="3fT77D" id="3XyRImWhu$U" role="3f6BbQ">
-                <property role="3fT77I" value="and" />
-              </node>
               <node concept="3fT77D" id="3XyRImWhu$V" role="3f6BbQ">
                 <property role="3fT77I" value="edges" />
               </node>
               <node concept="3fT77D" id="3XyRImWhu$W" role="3f6BbQ">
-                <property role="3fT77I" value="in" />
+                <property role="3fT77I" value="between" />
               </node>
-              <node concept="3fT77D" id="3XyRImWhu$X" role="3f6BbQ">
-                <property role="3fT77I" value="languages" />
-              </node>
-              <node concept="3fT77D" id="3XyRImWhu$Y" role="3f6BbQ">
-                <property role="3fT77I" value="of" />
-              </node>
-              <node concept="3fT77D" id="3XyRImWhu$Z" role="3f6BbQ">
+              <node concept="3fT77D" id="1EvVh0$IiFl" role="3f6BbQ">
                 <property role="3fT77I" value="all" />
               </node>
-              <node concept="3fT77D" id="3XyRImWhu_0" role="3f6BbQ">
-                <property role="3fT77I" value="foci" />
+              <node concept="3fT77D" id="1EvVh0$IiFm" role="3f6BbQ">
+                <property role="3fT77I" value="nodes" />
+              </node>
+              <node concept="3fT77D" id="1EvVh0$IiFn" role="3f6BbQ">
+                <property role="3fT77I" value="in" />
+              </node>
+              <node concept="3fT77D" id="1EvVh0$IiFo" role="3f6BbQ">
+                <property role="3fT77I" value="L1" />
               </node>
             </node>
           </node>
@@ -1707,32 +1642,7 @@
             </node>
           </node>
           <node concept="1gCOcu" id="3XyRImWhu$x" role="1gz1_V">
-            <node concept="3f6AUQ" id="3XyRImWhu_1" role="1hXWCf">
-              <node concept="3fT77D" id="3XyRImWhu_2" role="3f6BbQ">
-                <property role="3fT77I" value="-" />
-              </node>
-              <node concept="3fT77D" id="3XyRImWhu_3" role="3f6BbQ">
-                <property role="3fT77I" value="Package" />
-              </node>
-              <node concept="3fT77D" id="6NgVmTsv43F" role="3f6BbQ">
-                <property role="3fT77I" value="and" />
-              </node>
-              <node concept="3fT77D" id="6NgVmTsv43G" role="3f6BbQ">
-                <property role="3fT77I" value="model" />
-              </node>
-              <node concept="3fT77D" id="6NgVmTsv43H" role="3f6BbQ">
-                <property role="3fT77I" value="structure" />
-              </node>
-              <node concept="3fT77D" id="6NgVmTsv43I" role="3f6BbQ">
-                <property role="3fT77I" value="for" />
-              </node>
-              <node concept="3fT77D" id="6NgVmTsv43J" role="3f6BbQ">
-                <property role="3fT77I" value="all" />
-              </node>
-              <node concept="3fT77D" id="6NgVmTsv43K" role="3f6BbQ">
-                <property role="3fT77I" value="nodes" />
-              </node>
-            </node>
+            <node concept="3f6AUQ" id="1EvVh0$KFO3" role="1hXWCf" />
           </node>
         </node>
         <node concept="1gz1_T" id="3XyRImWht$1" role="1gz1_U">
@@ -1800,44 +1710,56 @@
           </node>
           <node concept="1gCOcu" id="3XyRImWhu_J" role="1gz1_V">
             <node concept="3f6AUQ" id="3XyRImWhu_V" role="1hXWCf">
-              <node concept="3fT77D" id="3XyRImWhu_W" role="3f6BbQ">
+              <node concept="3fT77D" id="1EvVh0$IiFF" role="3f6BbQ">
                 <property role="3fT77I" value="-" />
               </node>
-              <node concept="3fT77D" id="3XyRImWhu_X" role="3f6BbQ">
+              <node concept="3fT77D" id="3XyRImWhuA9" role="3f6BbQ">
+                <property role="3fT77I" value="Extends" />
+              </node>
+              <node concept="3fT77D" id="1EvVh0$IiFH" role="3f6BbQ">
                 <property role="3fT77I" value="L2" />
               </node>
-              <node concept="3fT77D" id="3XyRImWhu_Y" role="3f6BbQ">
-                <property role="3fT77I" value="plus" />
+              <node concept="3fT77D" id="1EvVh0$IiFI" role="3f6BbQ">
+                <property role="3fT77I" value="by" />
               </node>
-              <node concept="3fT77D" id="3XyRImWhu_Z" role="3f6BbQ">
-                <property role="3fT77I" value="1-hop" />
-              </node>
-              <node concept="3fT77D" id="3XyRImWhuA0" role="3f6BbQ">
-                <property role="3fT77I" value="neighbourhood" />
-              </node>
-              <node concept="3fT77D" id="3XyRImWhuA1" role="3f6BbQ">
-                <property role="3fT77I" value="for" />
-              </node>
-              <node concept="3fT77D" id="3XyRImWhuA2" role="3f6BbQ">
+              <node concept="3fT77D" id="1EvVh0$IiFJ" role="3f6BbQ">
                 <property role="3fT77I" value="all" />
               </node>
-              <node concept="3fT77D" id="3XyRImWhuA3" role="3f6BbQ">
-                <property role="3fT77I" value="foci" />
+              <node concept="3fT77D" id="1EvVh0$IiFK" role="3f6BbQ">
+                <property role="3fT77I" value="nodes" />
               </node>
-              <node concept="3fT77D" id="6NgVmTsv46l" role="3f6BbQ">
-                <property role="3fT77I" value="(including" />
+              <node concept="3fT77D" id="1EvVh0$IiFL" role="3f6BbQ">
+                <property role="3fT77I" value="in" />
               </node>
-              <node concept="3fT77D" id="3XyRImWhuA6" role="3f6BbQ">
-                <property role="3fT77I" value="package" />
+              <node concept="3fT77D" id="1EvVh0$IiFM" role="3f6BbQ">
+                <property role="3fT77I" value="the" />
               </node>
-              <node concept="3fT77D" id="3XyRImWhuA7" role="3f6BbQ">
-                <property role="3fT77I" value="and" />
+              <node concept="3fT77D" id="1EvVh0$IiFN" role="3f6BbQ">
+                <property role="3fT77I" value="languages" />
               </node>
-              <node concept="3fT77D" id="3XyRImWhuA8" role="3f6BbQ">
-                <property role="3fT77I" value="model" />
+              <node concept="3fT77D" id="1EvVh0$IiFO" role="3f6BbQ">
+                <property role="3fT77I" value="of" />
               </node>
-              <node concept="3fT77D" id="3XyRImWhuA9" role="3f6BbQ">
-                <property role="3fT77I" value="structure)" />
+              <node concept="3fT77D" id="1EvVh0$IiFP" role="3f6BbQ">
+                <property role="3fT77I" value="all" />
+              </node>
+              <node concept="3fT77D" id="1EvVh0$IiFQ" role="3f6BbQ">
+                <property role="3fT77I" value="foci;" />
+              </node>
+              <node concept="3fT77D" id="1EvVh0$IiFR" role="3f6BbQ">
+                <property role="3fT77I" value="all" />
+              </node>
+              <node concept="3fT77D" id="1EvVh0$IiFS" role="3f6BbQ">
+                <property role="3fT77I" value="edges" />
+              </node>
+              <node concept="3fT77D" id="1EvVh0$IiFT" role="3f6BbQ">
+                <property role="3fT77I" value="betwen" />
+              </node>
+              <node concept="3fT77D" id="1EvVh0$IiFU" role="3f6BbQ">
+                <property role="3fT77I" value="all" />
+              </node>
+              <node concept="3fT77D" id="1EvVh0$IiFV" role="3f6BbQ">
+                <property role="3fT77I" value="nodes" />
               </node>
             </node>
           </node>
