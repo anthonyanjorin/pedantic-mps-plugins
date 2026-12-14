@@ -237,5 +237,18 @@
       <ref role="20lvS9" to="tpck:gw2VY9q" resolve="BaseConcept" />
     </node>
   </node>
+  <node concept="1TIwiD" id="6LTLVCxEpy_">
+    <property role="EcuMT" value="7816498230520813733" />
+    <property role="3GE5qa" value="diagrams.classDiagrams" />
+    <property role="TrG5h" value="PlantUMLClassStack" />
+    <ref role="1TJDcQ" node="6NgVmTsBiqr" resolve="PlantUMLClass" />
+    <node concept="1TJgyj" id="6LTLVCxErj6" role="1TKVEi">
+      <property role="IQ2ns" value="7816498230520820934" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="stackedClasses" />
+      <property role="20lbJX" value="fLJekj5/_0__n" />
+      <ref role="20lvS9" node="6NgVmTsBiqr" resolve="PlantUMLClass" />
+    </node>
+  </node>
 </model>
 
