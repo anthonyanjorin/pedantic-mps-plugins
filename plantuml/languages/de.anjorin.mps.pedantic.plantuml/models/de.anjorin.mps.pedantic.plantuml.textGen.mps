@@ -33,7 +33,9 @@
       <concept id="1081236700937" name="jetbrains.mps.baseLanguage.structure.StaticMethodCall" flags="nn" index="2YIFZM">
         <reference id="1144433194310" name="classConcept" index="1Pybhc" />
       </concept>
+      <concept id="1070534370425" name="jetbrains.mps.baseLanguage.structure.IntegerType" flags="in" index="10Oyi0" />
       <concept id="1068431474542" name="jetbrains.mps.baseLanguage.structure.VariableDeclaration" flags="ng" index="33uBYm">
+        <property id="1176718929932" name="isFinal" index="3TUv4t" />
         <child id="1068431790190" name="initializer" index="33vP2m" />
       </concept>
       <concept id="1068498886296" name="jetbrains.mps.baseLanguage.structure.VariableReference" flags="nn" index="37vLTw">
@@ -45,7 +47,6 @@
       <concept id="4972933694980447171" name="jetbrains.mps.baseLanguage.structure.BaseVariableDeclaration" flags="ng" index="19Szcq">
         <child id="5680397130376446158" name="type" index="1tU5fm" />
       </concept>
-      <concept id="1068580123152" name="jetbrains.mps.baseLanguage.structure.EqualsExpression" flags="nn" index="3clFbC" />
       <concept id="1068580123155" name="jetbrains.mps.baseLanguage.structure.ExpressionStatement" flags="nn" index="3clFbF">
         <child id="1068580123156" name="expression" index="3clFbG" />
       </concept>
@@ -807,6 +808,17 @@
     <ref role="WuzLi" to="31f4:6LTLVCxEpy_" resolve="PlantUMLClassStack" />
     <node concept="11bSqf" id="6LTLVCyQ7Ny" role="11c4hB">
       <node concept="3clFbS" id="6LTLVCyQ7Nz" role="2VODD2">
+        <node concept="3cpWs8" id="JMqZyK39$L" role="3cqZAp">
+          <node concept="3cpWsn" id="JMqZyK39$J" role="3cpWs9">
+            <property role="3TUv4t" value="true" />
+            <property role="TrG5h" value="MAX" />
+            <node concept="10Oyi0" id="JMqZyK39NK" role="1tU5fm" />
+            <node concept="3cmrfG" id="JMqZyK39Qa" role="33vP2m">
+              <property role="3cmrfH" value="7" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbH" id="JMqZyK38LM" role="3cqZAp" />
         <node concept="lc7rE" id="6LTLVCyQ9Ay" role="3cqZAp">
           <node concept="la8eA" id="6LTLVCyQ9Az" role="lcghm">
             <property role="lacIc" value="class " />
@@ -848,7 +860,7 @@
               <property role="3oM_SC" value="pick" />
             </node>
             <node concept="3oM_SD" id="6LTLVCyX5H7" role="1PaTwD">
-              <property role="3oM_SC" value="25" />
+              <property role="3oM_SC" value="10" />
             </node>
             <node concept="3oM_SD" id="6LTLVCyX5Ht" role="1PaTwD">
               <property role="3oM_SC" value="classes" />
@@ -943,8 +955,13 @@
                     <ref role="3cqZAo" node="6LTLVCzmlfu" resolve="classes" />
                   </node>
                   <node concept="8ftyA" id="6LTLVCzmCF6" role="2OqNvi">
-                    <node concept="3cmrfG" id="6LTLVCznkG8" role="8f$Dv">
-                      <property role="3cmrfH" value="10" />
+                    <node concept="3cpWsd" id="JMqZyK3bVt" role="8f$Dv">
+                      <node concept="3cmrfG" id="JMqZyK3bVx" role="3uHU7w">
+                        <property role="3cmrfH" value="1" />
+                      </node>
+                      <node concept="37vLTw" id="JMqZyK39Uo" role="3uHU7B">
+                        <ref role="3cqZAo" node="JMqZyK39$J" resolve="MAX" />
+                      </node>
                     </node>
                   </node>
                 </node>
@@ -961,8 +978,8 @@
               </node>
               <node concept="34oBXx" id="6LTLVCzm_wf" role="2OqNvi" />
             </node>
-            <node concept="3cmrfG" id="6LTLVCznkDV" role="3uHU7w">
-              <property role="3cmrfH" value="11" />
+            <node concept="37vLTw" id="JMqZyK39QH" role="3uHU7w">
+              <ref role="3cqZAo" node="JMqZyK39$J" resolve="MAX" />
             </node>
           </node>
         </node>
@@ -1029,15 +1046,21 @@
                       </node>
                     </node>
                     <node concept="3eNFk2" id="6LTLVCzmFj5" role="3eNLev">
-                      <node concept="3clFbC" id="6LTLVCzmIsR" role="3eO9$A">
-                        <node concept="2OqwBi" id="6LTLVCzmFBd" role="3uHU7B">
-                          <node concept="37vLTw" id="6LTLVCzmFmE" role="2Oq$k0">
+                      <node concept="3eOSWO" id="JMqZyK2FGZ" role="3eO9$A">
+                        <node concept="2OqwBi" id="JMqZyK3FCF" role="3uHU7w">
+                          <node concept="37vLTw" id="JMqZyK3bXb" role="2Oq$k0">
                             <ref role="3cqZAo" node="6LTLVCzmlfu" resolve="classes" />
                           </node>
-                          <node concept="34oBXx" id="6LTLVCzmG2n" role="2OqNvi" />
+                          <node concept="34oBXx" id="JMqZyK3G7W" role="2OqNvi" />
                         </node>
-                        <node concept="3cmrfG" id="6LTLVCznkJa" role="3uHU7w">
-                          <property role="3cmrfH" value="10" />
+                        <node concept="2OqwBi" id="JMqZyK3_lu" role="3uHU7B">
+                          <node concept="2OqwBi" id="JMqZyK3x3G" role="2Oq$k0">
+                            <node concept="117lpO" id="JMqZyK3x3H" role="2Oq$k0" />
+                            <node concept="3Tsc0h" id="JMqZyK3x3I" role="2OqNvi">
+                              <ref role="3TtcxE" to="31f4:6LTLVCxErj6" resolve="stackedClasses" />
+                            </node>
+                          </node>
+                          <node concept="34oBXx" id="JMqZyK3EQ8" role="2OqNvi" />
                         </node>
                       </node>
                       <node concept="3clFbS" id="6LTLVCzmFj7" role="3eOfB_">
@@ -1049,12 +1072,12 @@
                         </node>
                         <node concept="lc7rE" id="6LTLVCzmJpI" role="3cqZAp">
                           <node concept="la8eA" id="6LTLVCzmJtf" role="lcghm">
-                            <property role="lacIc" value="&lt;&amp;plus&gt; " />
+                            <property role="lacIc" value="&lt;color:#777777&gt;⋮ " />
                           </node>
                           <node concept="l9hG8" id="6LTLVCzmJBI" role="lcghm">
                             <node concept="3cpWs3" id="6LTLVCzmZDS" role="lb14g">
                               <node concept="Xl_RD" id="6LTLVCzmZJl" role="3uHU7w">
-                                <property role="Xl_RC" value=" more..." />
+                                <property role="Xl_RC" value=" more...&lt;/color&gt;" />
                               </node>
                               <node concept="1eOMI4" id="6LTLVCzn1ui" role="3uHU7B">
                                 <node concept="3cpWsd" id="6LTLVCzmW4Q" role="1eOMHV">
