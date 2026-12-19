@@ -181,6 +181,11 @@
       <property role="TrG5h" value="type" />
       <ref role="AX2Wp" node="tcx2VLoArm" resolve="PlantUMLLinkType" />
     </node>
+    <node concept="1TJgyi" id="3a0fNCw1GD0" role="1TKVEl">
+      <property role="IQ2nx" value="3638978017793329728" />
+      <property role="TrG5h" value="colour" />
+      <ref role="AX2Wp" node="3a0fNCw1GCX" resolve="PlantUMLColour" />
+    </node>
     <node concept="PrWs8" id="6H_0eGdOxJI" role="PzmwI">
       <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
     </node>
@@ -225,6 +230,10 @@
       <property role="3tVfz5" value="525940593648625369" />
       <property role="TrG5h" value="REFERENCE" />
     </node>
+    <node concept="25R33" id="3a0fNCw1GCV" role="25R1y">
+      <property role="3tVfz5" value="3638978017793329723" />
+      <property role="TrG5h" value="DEPENDENCY" />
+    </node>
   </node>
   <node concept="1TIwiD" id="7abK3lcqlfX">
     <property role="EcuMT" value="8253902077234336765" />
@@ -248,6 +257,20 @@
       <property role="20kJfa" value="stackedClasses" />
       <property role="20lbJX" value="fLJekj5/_0__n" />
       <ref role="20lvS9" node="6NgVmTsBiqr" resolve="PlantUMLClass" />
+    </node>
+  </node>
+  <node concept="25R3W" id="3a0fNCw1GCX">
+    <property role="3F6X1D" value="3638978017793329725" />
+    <property role="3GE5qa" value="diagrams" />
+    <property role="TrG5h" value="PlantUMLColour" />
+    <ref role="1H5jkz" node="3a0fNCw1GCZ" resolve="BLACK" />
+    <node concept="25R33" id="3a0fNCw1GCZ" role="25R1y">
+      <property role="3tVfz5" value="3638978017793329727" />
+      <property role="TrG5h" value="BLACK" />
+    </node>
+    <node concept="25R33" id="3a0fNCw1GCY" role="25R1y">
+      <property role="3tVfz5" value="3638978017793329726" />
+      <property role="TrG5h" value="GREY" />
     </node>
   </node>
 </model>

@@ -155,6 +155,7 @@
       <concept id="2453008993612559839" name="jetbrains.mps.lang.smodel.structure.EnumSwitchExpression" flags="ng" index="3X5UdL">
         <child id="2453008993612714935" name="cases" index="3X5gkp" />
         <child id="2453008993612559840" name="enumExpression" index="3X5Ude" />
+        <child id="2453008993619909454" name="otherwiseBody" index="3XxORw" />
       </concept>
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
@@ -731,10 +732,25 @@
                   </node>
                 </node>
               </node>
+              <node concept="3X5Udd" id="3a0fNCw5VYm" role="3X5gkp">
+                <node concept="21nZrQ" id="3a0fNCw5VYn" role="3X5Uda">
+                  <ref role="21nZrZ" to="31f4:3a0fNCw1GCV" resolve="DEPENDENCY" />
+                </node>
+                <node concept="3X5gDF" id="3a0fNCw5W1q" role="3X5gFO">
+                  <node concept="Xl_RD" id="3a0fNCw5W1p" role="3X5gDC">
+                    <property role="Xl_RC" value=".." />
+                  </node>
+                </node>
+              </node>
               <node concept="2OqwBi" id="tcx2VLpz15" role="3X5Ude">
                 <node concept="117lpO" id="tcx2VLpyUp" role="2Oq$k0" />
                 <node concept="3TrcHB" id="tcx2VLpzbA" role="2OqNvi">
                   <ref role="3TsBF5" to="31f4:6H_0eGdNBD2" resolve="type" />
+                </node>
+              </node>
+              <node concept="3X5gDF" id="3a0fNCw6ij0" role="3XxORw">
+                <node concept="Xl_RD" id="3a0fNCw6iiZ" role="3X5gDC">
+                  <property role="Xl_RC" value="" />
                 </node>
               </node>
             </node>
@@ -760,6 +776,58 @@
                 </node>
               </node>
             </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="3a0fNCw5XEx" role="3cqZAp">
+          <node concept="3cpWsn" id="3a0fNCw5XE$" role="3cpWs9">
+            <property role="TrG5h" value="colour" />
+            <node concept="17QB3L" id="3a0fNCw5XEv" role="1tU5fm" />
+            <node concept="3X5UdL" id="3a0fNCw5XJD" role="33vP2m">
+              <node concept="2OqwBi" id="3a0fNCw5XQZ" role="3X5Ude">
+                <node concept="117lpO" id="3a0fNCw5XKf" role="2Oq$k0" />
+                <node concept="3TrcHB" id="3a0fNCw5Ya0" role="2OqNvi">
+                  <ref role="3TsBF5" to="31f4:3a0fNCw1GD0" resolve="colour" />
+                </node>
+              </node>
+              <node concept="3X5Udd" id="3a0fNCw5YcP" role="3X5gkp">
+                <node concept="21nZrQ" id="3a0fNCw5YcO" role="3X5Uda">
+                  <ref role="21nZrZ" to="31f4:3a0fNCw1GCY" resolve="GREY" />
+                </node>
+                <node concept="3X5gDF" id="3a0fNCw5Ydx" role="3X5gFO">
+                  <node concept="Xl_RD" id="3a0fNCw5Ydw" role="3X5gDC">
+                    <property role="Xl_RC" value="#grey;text:grey" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3X5Udd" id="3a0fNCw5Ygx" role="3X5gkp">
+                <node concept="21nZrQ" id="3a0fNCw5Ygy" role="3X5Uda">
+                  <ref role="21nZrZ" to="31f4:3a0fNCw1GCZ" resolve="BLACK" />
+                </node>
+                <node concept="3X5gDF" id="3a0fNCw5Yin" role="3X5gFO">
+                  <node concept="Xl_RD" id="3a0fNCw5Yim" role="3X5gDC">
+                    <property role="Xl_RC" value="" />
+                  </node>
+                </node>
+              </node>
+              <node concept="3X5gDF" id="3a0fNCw6in$" role="3XxORw">
+                <node concept="Xl_RD" id="3a0fNCw6inz" role="3X5gDC">
+                  <property role="Xl_RC" value="" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="lc7rE" id="3a0fNCw5Yow" role="3cqZAp">
+          <node concept="la8eA" id="3a0fNCw5Yto" role="lcghm">
+            <property role="lacIc" value=" " />
+          </node>
+          <node concept="l9hG8" id="3a0fNCw5YwG" role="lcghm">
+            <node concept="37vLTw" id="3a0fNCw5YyD" role="lb14g">
+              <ref role="3cqZAo" node="3a0fNCw5XE$" resolve="colour" />
+            </node>
+          </node>
+          <node concept="la8eA" id="3a0fNCw5YBx" role="lcghm">
+            <property role="lacIc" value=" " />
           </node>
         </node>
         <node concept="3clFbJ" id="tcx2VLqbFP" role="3cqZAp">
