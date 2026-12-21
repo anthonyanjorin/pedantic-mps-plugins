@@ -5059,23 +5059,8 @@
             </node>
             <node concept="1rXfSq" id="JMqZyJuBgA" role="33vP2m">
               <ref role="37wK5l" node="6LTLVCzagUg" resolve="createStacksBasedOnPackages" />
-              <node concept="2ShNRf" id="JMqZyJvgxv" role="37wK5m">
-                <node concept="kMnCb" id="JMqZyJvgs_" role="2ShVmc">
-                  <node concept="2hMVRd" id="JMqZyJvgsA" role="kMuH3">
-                    <node concept="3Tqbb2" id="JMqZyJvgsB" role="2hN53Y">
-                      <ref role="ehGHo" to="tpck:gw2VY9q" resolve="BaseConcept" />
-                    </node>
-                  </node>
-                  <node concept="1bVj0M" id="JMqZyJvn3Z" role="kMx8a">
-                    <node concept="3clFbS" id="JMqZyJvn40" role="1bW5cS">
-                      <node concept="2n63Yl" id="JMqZyJvu7x" role="3cqZAp">
-                        <node concept="37vLTw" id="JMqZyJv_2C" role="2n6tg2">
-                          <ref role="3cqZAo" node="JMqZyJrvVV" resolve="spine" />
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                </node>
+              <node concept="37vLTw" id="3a0fNCwO7qJ" role="37wK5m">
+                <ref role="3cqZAo" node="JMqZyJrvVV" resolve="spine" />
               </node>
             </node>
           </node>
@@ -5186,103 +5171,121 @@
             </node>
           </node>
         </node>
-        <node concept="3cpWs8" id="6LTLVCxK$qz" role="3cqZAp">
-          <node concept="3cpWsn" id="6LTLVCxK$qA" role="3cpWs9">
-            <property role="TrG5h" value="stacks" />
-            <node concept="3rvAFt" id="6LTLVCxK$qt" role="1tU5fm">
-              <node concept="3Tqbb2" id="6LTLVCxKDte" role="3rvQeY">
-                <ref role="ehGHo" to="31f4:6NgVmTsC2pI" resolve="PlantUMLPackage" />
+        <node concept="3clFbH" id="3a0fNCwJMIV" role="3cqZAp" />
+        <node concept="3clFbF" id="3a0fNCwK1IQ" role="3cqZAp">
+          <node concept="2OqwBi" id="3a0fNCwKuqT" role="3clFbG">
+            <node concept="2OqwBi" id="3a0fNCwK7oI" role="2Oq$k0">
+              <node concept="37vLTw" id="3a0fNCwK1IO" role="2Oq$k0">
+                <ref role="3cqZAo" node="6LTLVCxbSH6" resolve="partitions" />
               </node>
-              <node concept="2hMVRd" id="6LTLVCxKMX1" role="3rvSg0">
-                <node concept="3Tqbb2" id="6LTLVCxKRF0" role="2hN53Y">
-                  <ref role="ehGHo" to="31f4:6NgVmTsBiqr" resolve="PlantUMLClass" />
-                </node>
-              </node>
+              <node concept="T8wYR" id="3a0fNCwKj2R" role="2OqNvi" />
             </node>
-            <node concept="1rXfSq" id="6LTLVCzagUn" role="33vP2m">
-              <ref role="37wK5l" node="6LTLVCzagUg" resolve="createStacksBasedOnPackages" />
-              <node concept="2OqwBi" id="JMqZyJtIsG" role="37wK5m">
-                <node concept="37vLTw" id="6LTLVCzagUm" role="2Oq$k0">
-                  <ref role="3cqZAo" node="6LTLVCxbSH6" resolve="partitions" />
-                </node>
-                <node concept="T8wYR" id="JMqZyJtQVn" role="2OqNvi" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3SKdUt" id="6LTLVCxRLUg" role="3cqZAp">
-          <node concept="1PaTwC" id="6LTLVCxRLUh" role="1aUNEU">
-            <node concept="3oM_SD" id="6LTLVCxRLUi" role="1PaTwD">
-              <property role="3oM_SC" value="Transform" />
-            </node>
-            <node concept="3oM_SD" id="6LTLVCxRQS$" role="1PaTwD">
-              <property role="3oM_SC" value="only" />
-            </node>
-            <node concept="3oM_SD" id="6LTLVCzaC4x" role="1PaTwD">
-              <property role="3oM_SC" value="stacks" />
-            </node>
-            <node concept="3oM_SD" id="6LTLVCxRQSS" role="1PaTwD">
-              <property role="3oM_SC" value="with" />
-            </node>
-            <node concept="3oM_SD" id="6LTLVCxRQTb" role="1PaTwD">
-              <property role="3oM_SC" value="size" />
-            </node>
-            <node concept="3oM_SD" id="6LTLVCxRQTc" role="1PaTwD">
-              <property role="3oM_SC" value="&gt;" />
-            </node>
-            <node concept="3oM_SD" id="6LTLVCxRQTL" role="1PaTwD">
-              <property role="3oM_SC" value="1" />
-            </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="6LTLVCxRXbd" role="3cqZAp">
-          <node concept="2OqwBi" id="6LTLVCxTnw8" role="3clFbG">
-            <node concept="2OqwBi" id="6LTLVCxSC$1" role="2Oq$k0">
-              <node concept="37vLTw" id="6LTLVCxRXbb" role="2Oq$k0">
-                <ref role="3cqZAo" node="6LTLVCxK$qA" resolve="stacks" />
-              </node>
-              <node concept="3zZkjj" id="6LTLVCxSI$j" role="2OqNvi">
-                <node concept="1bVj0M" id="6LTLVCxSI$l" role="23t8la">
-                  <node concept="3clFbS" id="6LTLVCxSI$m" role="1bW5cS">
-                    <node concept="3clFbF" id="6LTLVCxSSyR" role="3cqZAp">
-                      <node concept="3eOSWO" id="6LTLVCxTdbZ" role="3clFbG">
-                        <node concept="3cmrfG" id="6LTLVCxTifM" role="3uHU7w">
-                          <property role="3cmrfH" value="1" />
+            <node concept="2es0OD" id="3a0fNCwKEfV" role="2OqNvi">
+              <node concept="1bVj0M" id="3a0fNCwKEfX" role="23t8la">
+                <node concept="3clFbS" id="3a0fNCwKEfY" role="1bW5cS">
+                  <node concept="3cpWs8" id="6LTLVCxK$qz" role="3cqZAp">
+                    <node concept="3cpWsn" id="6LTLVCxK$qA" role="3cpWs9">
+                      <property role="TrG5h" value="stacks" />
+                      <node concept="3rvAFt" id="6LTLVCxK$qt" role="1tU5fm">
+                        <node concept="3Tqbb2" id="6LTLVCxKDte" role="3rvQeY">
+                          <ref role="ehGHo" to="31f4:6NgVmTsC2pI" resolve="PlantUMLPackage" />
                         </node>
-                        <node concept="2OqwBi" id="6LTLVCxSWN$" role="3uHU7B">
-                          <node concept="2OqwBi" id="6LTLVCxUu8$" role="2Oq$k0">
-                            <node concept="37vLTw" id="6LTLVCxSSyQ" role="2Oq$k0">
-                              <ref role="3cqZAo" node="6LTLVCxSI$n" resolve="s" />
-                            </node>
-                            <node concept="3AV6Ez" id="6LTLVCxUA0_" role="2OqNvi" />
+                        <node concept="2hMVRd" id="6LTLVCxKMX1" role="3rvSg0">
+                          <node concept="3Tqbb2" id="6LTLVCxKRF0" role="2hN53Y">
+                            <ref role="ehGHo" to="31f4:6NgVmTsBiqr" resolve="PlantUMLClass" />
                           </node>
-                          <node concept="34oBXx" id="6LTLVCxT3KS" role="2OqNvi" />
+                        </node>
+                      </node>
+                      <node concept="1rXfSq" id="6LTLVCzagUn" role="33vP2m">
+                        <ref role="37wK5l" node="6LTLVCzagUg" resolve="createStacksBasedOnPackages" />
+                        <node concept="37vLTw" id="3a0fNCwM69o" role="37wK5m">
+                          <ref role="3cqZAo" node="3a0fNCwKEfZ" resolve="partitionOfSameColour" />
                         </node>
                       </node>
                     </node>
                   </node>
-                  <node concept="gl6BB" id="6LTLVCxSI$n" role="1bW2Oz">
-                    <property role="TrG5h" value="s" />
-                    <node concept="2jxLKc" id="6LTLVCxSI$o" role="1tU5fm" />
+                  <node concept="3SKdUt" id="6LTLVCxRLUg" role="3cqZAp">
+                    <node concept="1PaTwC" id="6LTLVCxRLUh" role="1aUNEU">
+                      <node concept="3oM_SD" id="6LTLVCxRLUi" role="1PaTwD">
+                        <property role="3oM_SC" value="Transform" />
+                      </node>
+                      <node concept="3oM_SD" id="6LTLVCxRQS$" role="1PaTwD">
+                        <property role="3oM_SC" value="only" />
+                      </node>
+                      <node concept="3oM_SD" id="6LTLVCzaC4x" role="1PaTwD">
+                        <property role="3oM_SC" value="stacks" />
+                      </node>
+                      <node concept="3oM_SD" id="6LTLVCxRQSS" role="1PaTwD">
+                        <property role="3oM_SC" value="with" />
+                      </node>
+                      <node concept="3oM_SD" id="6LTLVCxRQTb" role="1PaTwD">
+                        <property role="3oM_SC" value="size" />
+                      </node>
+                      <node concept="3oM_SD" id="6LTLVCxRQTc" role="1PaTwD">
+                        <property role="3oM_SC" value="&gt;" />
+                      </node>
+                      <node concept="3oM_SD" id="6LTLVCxRQTL" role="1PaTwD">
+                        <property role="3oM_SC" value="1" />
+                      </node>
+                    </node>
                   </node>
-                </node>
-              </node>
-            </node>
-            <node concept="2es0OD" id="6LTLVCxTuxk" role="2OqNvi">
-              <node concept="1bVj0M" id="6LTLVCxTuxm" role="23t8la">
-                <node concept="3clFbS" id="6LTLVCxTuxn" role="1bW5cS">
-                  <node concept="3clFbF" id="6LTLVCxTGUU" role="3cqZAp">
-                    <node concept="1rXfSq" id="6LTLVCxTGUT" role="3clFbG">
-                      <ref role="37wK5l" node="6LTLVCxkPLc" resolve="createParallelStack" />
-                      <node concept="37vLTw" id="6LTLVCxTNa2" role="37wK5m">
-                        <ref role="3cqZAo" node="6LTLVCxTuxo" resolve="stack" />
+                  <node concept="3clFbF" id="6LTLVCxRXbd" role="3cqZAp">
+                    <node concept="2OqwBi" id="6LTLVCxTnw8" role="3clFbG">
+                      <node concept="2OqwBi" id="6LTLVCxSC$1" role="2Oq$k0">
+                        <node concept="37vLTw" id="6LTLVCxRXbb" role="2Oq$k0">
+                          <ref role="3cqZAo" node="6LTLVCxK$qA" resolve="stacks" />
+                        </node>
+                        <node concept="3zZkjj" id="6LTLVCxSI$j" role="2OqNvi">
+                          <node concept="1bVj0M" id="6LTLVCxSI$l" role="23t8la">
+                            <node concept="3clFbS" id="6LTLVCxSI$m" role="1bW5cS">
+                              <node concept="3clFbF" id="6LTLVCxSSyR" role="3cqZAp">
+                                <node concept="3eOSWO" id="6LTLVCxTdbZ" role="3clFbG">
+                                  <node concept="3cmrfG" id="6LTLVCxTifM" role="3uHU7w">
+                                    <property role="3cmrfH" value="1" />
+                                  </node>
+                                  <node concept="2OqwBi" id="6LTLVCxSWN$" role="3uHU7B">
+                                    <node concept="2OqwBi" id="6LTLVCxUu8$" role="2Oq$k0">
+                                      <node concept="37vLTw" id="6LTLVCxSSyQ" role="2Oq$k0">
+                                        <ref role="3cqZAo" node="6LTLVCxSI$n" resolve="s" />
+                                      </node>
+                                      <node concept="3AV6Ez" id="6LTLVCxUA0_" role="2OqNvi" />
+                                    </node>
+                                    <node concept="34oBXx" id="6LTLVCxT3KS" role="2OqNvi" />
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                            <node concept="gl6BB" id="6LTLVCxSI$n" role="1bW2Oz">
+                              <property role="TrG5h" value="s" />
+                              <node concept="2jxLKc" id="6LTLVCxSI$o" role="1tU5fm" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="2es0OD" id="6LTLVCxTuxk" role="2OqNvi">
+                        <node concept="1bVj0M" id="6LTLVCxTuxm" role="23t8la">
+                          <node concept="3clFbS" id="6LTLVCxTuxn" role="1bW5cS">
+                            <node concept="3clFbF" id="6LTLVCxTGUU" role="3cqZAp">
+                              <node concept="1rXfSq" id="6LTLVCxTGUT" role="3clFbG">
+                                <ref role="37wK5l" node="6LTLVCxkPLc" resolve="createParallelStack" />
+                                <node concept="37vLTw" id="6LTLVCxTNa2" role="37wK5m">
+                                  <ref role="3cqZAo" node="6LTLVCxTuxo" resolve="stack" />
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                          <node concept="gl6BB" id="6LTLVCxTuxo" role="1bW2Oz">
+                            <property role="TrG5h" value="stack" />
+                            <node concept="2jxLKc" id="6LTLVCxTuxp" role="1tU5fm" />
+                          </node>
+                        </node>
                       </node>
                     </node>
                   </node>
                 </node>
-                <node concept="gl6BB" id="6LTLVCxTuxo" role="1bW2Oz">
-                  <property role="TrG5h" value="stack" />
-                  <node concept="2jxLKc" id="6LTLVCxTuxp" role="1tU5fm" />
+                <node concept="gl6BB" id="3a0fNCwKEfZ" role="1bW2Oz">
+                  <property role="TrG5h" value="partitionOfSameColour" />
+                  <node concept="2jxLKc" id="3a0fNCwKEg0" role="1tU5fm" />
                 </node>
               </node>
             </node>
@@ -5307,12 +5310,10 @@
         </node>
       </node>
       <node concept="37vLTG" id="6LTLVCzagU1" role="3clF46">
-        <property role="TrG5h" value="partitions" />
-        <node concept="A3Dl8" id="JMqZyJu3M$" role="1tU5fm">
-          <node concept="2hMVRd" id="JMqZyJub24" role="A3Ik2">
-            <node concept="3Tqbb2" id="JMqZyJuoWN" role="2hN53Y">
-              <ref role="ehGHo" to="tpck:gw2VY9q" resolve="BaseConcept" />
-            </node>
+        <property role="TrG5h" value="partition" />
+        <node concept="2hMVRd" id="JMqZyJub24" role="1tU5fm">
+          <node concept="3Tqbb2" id="JMqZyJuoWN" role="2hN53Y">
+            <ref role="ehGHo" to="tpck:gw2VY9q" resolve="BaseConcept" />
           </node>
         </node>
       </node>
@@ -5368,143 +5369,101 @@
         </node>
         <node concept="3clFbF" id="6LTLVCzagSQ" role="3cqZAp">
           <node concept="2OqwBi" id="6LTLVCzagSR" role="3clFbG">
-            <node concept="2OqwBi" id="6LTLVCzagSS" role="2Oq$k0">
-              <node concept="37vLTw" id="6LTLVCzagU7" role="2Oq$k0">
-                <ref role="3cqZAo" node="6LTLVCzagU1" resolve="partitions" />
-              </node>
-              <node concept="3zZkjj" id="6LTLVCzagT4" role="2OqNvi">
-                <node concept="1bVj0M" id="6LTLVCzagT5" role="23t8la">
-                  <node concept="3clFbS" id="6LTLVCzagT6" role="1bW5cS">
-                    <node concept="3clFbF" id="6LTLVCzagT7" role="3cqZAp">
-                      <node concept="3eOSWO" id="6LTLVCzagT8" role="3clFbG">
-                        <node concept="3cmrfG" id="6LTLVCzagT9" role="3uHU7w">
-                          <property role="3cmrfH" value="1" />
-                        </node>
-                        <node concept="2OqwBi" id="6LTLVCzagTa" role="3uHU7B">
-                          <node concept="37vLTw" id="6LTLVCzagTb" role="2Oq$k0">
-                            <ref role="3cqZAo" node="6LTLVCzagTd" resolve="partition" />
-                          </node>
-                          <node concept="34oBXx" id="6LTLVCzagTc" role="2OqNvi" />
-                        </node>
-                      </node>
-                    </node>
-                  </node>
-                  <node concept="gl6BB" id="6LTLVCzagTd" role="1bW2Oz">
-                    <property role="TrG5h" value="partition" />
-                    <node concept="2jxLKc" id="6LTLVCzagTe" role="1tU5fm" />
-                  </node>
-                </node>
-              </node>
+            <node concept="37vLTw" id="6LTLVCzagU7" role="2Oq$k0">
+              <ref role="3cqZAo" node="6LTLVCzagU1" resolve="partition" />
             </node>
             <node concept="2es0OD" id="6LTLVCzagTf" role="2OqNvi">
-              <node concept="1bVj0M" id="6LTLVCzagTg" role="23t8la">
-                <node concept="3clFbS" id="6LTLVCzagTh" role="1bW5cS">
-                  <node concept="3clFbF" id="6LTLVCzagTi" role="3cqZAp">
-                    <node concept="2OqwBi" id="6LTLVCzagTj" role="3clFbG">
-                      <node concept="37vLTw" id="6LTLVCzagTk" role="2Oq$k0">
-                        <ref role="3cqZAo" node="6LTLVCzagTX" resolve="partition" />
+              <node concept="1bVj0M" id="6LTLVCzagTm" role="23t8la">
+                <node concept="3clFbS" id="6LTLVCzagTn" role="1bW5cS">
+                  <node concept="3cpWs8" id="6LTLVCzagTo" role="3cqZAp">
+                    <node concept="3cpWsn" id="6LTLVCzagTp" role="3cpWs9">
+                      <property role="TrG5h" value="cls" />
+                      <node concept="3Tqbb2" id="6LTLVCzagTq" role="1tU5fm">
+                        <ref role="ehGHo" to="31f4:6NgVmTsBiqr" resolve="PlantUMLClass" />
                       </node>
-                      <node concept="2es0OD" id="6LTLVCzagTl" role="2OqNvi">
-                        <node concept="1bVj0M" id="6LTLVCzagTm" role="23t8la">
-                          <node concept="3clFbS" id="6LTLVCzagTn" role="1bW5cS">
-                            <node concept="3cpWs8" id="6LTLVCzagTo" role="3cqZAp">
-                              <node concept="3cpWsn" id="6LTLVCzagTp" role="3cpWs9">
-                                <property role="TrG5h" value="cls" />
-                                <node concept="3Tqbb2" id="6LTLVCzagTq" role="1tU5fm">
-                                  <ref role="ehGHo" to="31f4:6NgVmTsBiqr" resolve="PlantUMLClass" />
-                                </node>
-                                <node concept="1rXfSq" id="6LTLVCzagTr" role="33vP2m">
-                                  <ref role="37wK5l" node="6H_0eGdKlgM" resolve="createOrGetClassForNode" />
-                                  <node concept="37vLTw" id="6LTLVCzagTs" role="37wK5m">
-                                    <ref role="3cqZAo" node="6LTLVCzagTV" resolve="nodeInPartition" />
-                                  </node>
-                                </node>
-                              </node>
-                            </node>
-                            <node concept="3cpWs8" id="6LTLVCzagTt" role="3cqZAp">
-                              <node concept="3cpWsn" id="6LTLVCzagTu" role="3cpWs9">
-                                <property role="TrG5h" value="packageOfCls" />
-                                <node concept="3Tqbb2" id="6LTLVCzagTv" role="1tU5fm">
-                                  <ref role="ehGHo" to="31f4:6NgVmTsC2pI" resolve="PlantUMLPackage" />
-                                </node>
-                                <node concept="1PxgMI" id="6LTLVCzagTw" role="33vP2m">
-                                  <node concept="chp4Y" id="6LTLVCzagTx" role="3oSUPX">
-                                    <ref role="cht4Q" to="31f4:6NgVmTsC2pI" resolve="PlantUMLPackage" />
-                                  </node>
-                                  <node concept="2OqwBi" id="6LTLVCzagTy" role="1m5AlR">
-                                    <node concept="37vLTw" id="6LTLVCzagTz" role="2Oq$k0">
-                                      <ref role="3cqZAo" node="6LTLVCzagTp" resolve="cls" />
-                                    </node>
-                                    <node concept="1mfA1w" id="6LTLVCzagT$" role="2OqNvi" />
-                                  </node>
-                                </node>
-                              </node>
-                            </node>
-                            <node concept="3clFbJ" id="6LTLVCzagT_" role="3cqZAp">
-                              <node concept="3fqX7Q" id="6LTLVCzagTA" role="3clFbw">
-                                <node concept="2OqwBi" id="6LTLVCzagTB" role="3fr31v">
-                                  <node concept="37vLTw" id="6LTLVCzagTC" role="2Oq$k0">
-                                    <ref role="3cqZAo" node="6LTLVCzagSF" resolve="stacks" />
-                                  </node>
-                                  <node concept="2Nt0df" id="6LTLVCzagTD" role="2OqNvi">
-                                    <node concept="37vLTw" id="6LTLVCzagTE" role="38cxEo">
-                                      <ref role="3cqZAo" node="6LTLVCzagTu" resolve="packageOfCls" />
-                                    </node>
-                                  </node>
-                                </node>
-                              </node>
-                              <node concept="3clFbS" id="6LTLVCzagTF" role="3clFbx">
-                                <node concept="3clFbF" id="6LTLVCzagTG" role="3cqZAp">
-                                  <node concept="37vLTI" id="6LTLVCzagTH" role="3clFbG">
-                                    <node concept="2ShNRf" id="6LTLVCzagTI" role="37vLTx">
-                                      <node concept="32HrFt" id="6LTLVCzagTJ" role="2ShVmc">
-                                        <node concept="3Tqbb2" id="6LTLVCzagTK" role="HW$YZ">
-                                          <ref role="ehGHo" to="31f4:6NgVmTsBiqr" resolve="PlantUMLClass" />
-                                        </node>
-                                      </node>
-                                    </node>
-                                    <node concept="3EllGN" id="6LTLVCzagTL" role="37vLTJ">
-                                      <node concept="37vLTw" id="6LTLVCzagTM" role="3ElVtu">
-                                        <ref role="3cqZAo" node="6LTLVCzagTu" resolve="packageOfCls" />
-                                      </node>
-                                      <node concept="37vLTw" id="6LTLVCzagTN" role="3ElQJh">
-                                        <ref role="3cqZAo" node="6LTLVCzagSF" resolve="stacks" />
-                                      </node>
-                                    </node>
-                                  </node>
-                                </node>
-                              </node>
-                            </node>
-                            <node concept="3clFbF" id="6LTLVCzagTO" role="3cqZAp">
-                              <node concept="2OqwBi" id="6LTLVCzagTP" role="3clFbG">
-                                <node concept="3EllGN" id="6LTLVCzagTQ" role="2Oq$k0">
-                                  <node concept="37vLTw" id="6LTLVCzagTR" role="3ElVtu">
-                                    <ref role="3cqZAo" node="6LTLVCzagTu" resolve="packageOfCls" />
-                                  </node>
-                                  <node concept="37vLTw" id="6LTLVCzagTS" role="3ElQJh">
-                                    <ref role="3cqZAo" node="6LTLVCzagSF" resolve="stacks" />
-                                  </node>
-                                </node>
-                                <node concept="TSZUe" id="6LTLVCzagTT" role="2OqNvi">
-                                  <node concept="37vLTw" id="6LTLVCzagTU" role="25WWJ7">
-                                    <ref role="3cqZAo" node="6LTLVCzagTp" resolve="cls" />
-                                  </node>
-                                </node>
+                      <node concept="1rXfSq" id="6LTLVCzagTr" role="33vP2m">
+                        <ref role="37wK5l" node="6H_0eGdKlgM" resolve="createOrGetClassForNode" />
+                        <node concept="37vLTw" id="6LTLVCzagTs" role="37wK5m">
+                          <ref role="3cqZAo" node="6LTLVCzagTV" resolve="nodeInPartition" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3cpWs8" id="6LTLVCzagTt" role="3cqZAp">
+                    <node concept="3cpWsn" id="6LTLVCzagTu" role="3cpWs9">
+                      <property role="TrG5h" value="packageOfCls" />
+                      <node concept="3Tqbb2" id="6LTLVCzagTv" role="1tU5fm">
+                        <ref role="ehGHo" to="31f4:6NgVmTsC2pI" resolve="PlantUMLPackage" />
+                      </node>
+                      <node concept="1PxgMI" id="6LTLVCzagTw" role="33vP2m">
+                        <node concept="chp4Y" id="6LTLVCzagTx" role="3oSUPX">
+                          <ref role="cht4Q" to="31f4:6NgVmTsC2pI" resolve="PlantUMLPackage" />
+                        </node>
+                        <node concept="2OqwBi" id="6LTLVCzagTy" role="1m5AlR">
+                          <node concept="37vLTw" id="6LTLVCzagTz" role="2Oq$k0">
+                            <ref role="3cqZAo" node="6LTLVCzagTp" resolve="cls" />
+                          </node>
+                          <node concept="1mfA1w" id="6LTLVCzagT$" role="2OqNvi" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbJ" id="6LTLVCzagT_" role="3cqZAp">
+                    <node concept="3fqX7Q" id="6LTLVCzagTA" role="3clFbw">
+                      <node concept="2OqwBi" id="6LTLVCzagTB" role="3fr31v">
+                        <node concept="37vLTw" id="6LTLVCzagTC" role="2Oq$k0">
+                          <ref role="3cqZAo" node="6LTLVCzagSF" resolve="stacks" />
+                        </node>
+                        <node concept="2Nt0df" id="6LTLVCzagTD" role="2OqNvi">
+                          <node concept="37vLTw" id="6LTLVCzagTE" role="38cxEo">
+                            <ref role="3cqZAo" node="6LTLVCzagTu" resolve="packageOfCls" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="3clFbS" id="6LTLVCzagTF" role="3clFbx">
+                      <node concept="3clFbF" id="6LTLVCzagTG" role="3cqZAp">
+                        <node concept="37vLTI" id="6LTLVCzagTH" role="3clFbG">
+                          <node concept="2ShNRf" id="6LTLVCzagTI" role="37vLTx">
+                            <node concept="32HrFt" id="6LTLVCzagTJ" role="2ShVmc">
+                              <node concept="3Tqbb2" id="6LTLVCzagTK" role="HW$YZ">
+                                <ref role="ehGHo" to="31f4:6NgVmTsBiqr" resolve="PlantUMLClass" />
                               </node>
                             </node>
                           </node>
-                          <node concept="gl6BB" id="6LTLVCzagTV" role="1bW2Oz">
-                            <property role="TrG5h" value="nodeInPartition" />
-                            <node concept="2jxLKc" id="6LTLVCzagTW" role="1tU5fm" />
+                          <node concept="3EllGN" id="6LTLVCzagTL" role="37vLTJ">
+                            <node concept="37vLTw" id="6LTLVCzagTM" role="3ElVtu">
+                              <ref role="3cqZAo" node="6LTLVCzagTu" resolve="packageOfCls" />
+                            </node>
+                            <node concept="37vLTw" id="6LTLVCzagTN" role="3ElQJh">
+                              <ref role="3cqZAo" node="6LTLVCzagSF" resolve="stacks" />
+                            </node>
                           </node>
                         </node>
                       </node>
                     </node>
                   </node>
+                  <node concept="3clFbF" id="6LTLVCzagTO" role="3cqZAp">
+                    <node concept="2OqwBi" id="6LTLVCzagTP" role="3clFbG">
+                      <node concept="3EllGN" id="6LTLVCzagTQ" role="2Oq$k0">
+                        <node concept="37vLTw" id="6LTLVCzagTR" role="3ElVtu">
+                          <ref role="3cqZAo" node="6LTLVCzagTu" resolve="packageOfCls" />
+                        </node>
+                        <node concept="37vLTw" id="6LTLVCzagTS" role="3ElQJh">
+                          <ref role="3cqZAo" node="6LTLVCzagSF" resolve="stacks" />
+                        </node>
+                      </node>
+                      <node concept="TSZUe" id="6LTLVCzagTT" role="2OqNvi">
+                        <node concept="37vLTw" id="6LTLVCzagTU" role="25WWJ7">
+                          <ref role="3cqZAo" node="6LTLVCzagTp" resolve="cls" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
                 </node>
-                <node concept="gl6BB" id="6LTLVCzagTX" role="1bW2Oz">
-                  <property role="TrG5h" value="partition" />
-                  <node concept="2jxLKc" id="6LTLVCzagTY" role="1tU5fm" />
+                <node concept="gl6BB" id="6LTLVCzagTV" role="1bW2Oz">
+                  <property role="TrG5h" value="nodeInPartition" />
+                  <node concept="2jxLKc" id="6LTLVCzagTW" role="1tU5fm" />
                 </node>
               </node>
             </node>

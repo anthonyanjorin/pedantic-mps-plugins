@@ -898,16 +898,6 @@
             </node>
           </node>
         </node>
-        <node concept="2xdQw9" id="38vZLRym578" role="3cqZAp">
-          <node concept="3cpWs3" id="38vZLRym7Lm" role="9lYJi">
-            <node concept="37vLTw" id="38vZLRymePv" role="3uHU7w">
-              <ref role="3cqZAo" node="6NgVmTsKxoA" resolve="decodedRef" />
-            </node>
-            <node concept="Xl_RD" id="38vZLRym57a" role="3uHU7B">
-              <property role="Xl_RC" value="Decoded ref: " />
-            </node>
-          </node>
-        </node>
         <node concept="3J1_TO" id="6NgVmTsHH5E" role="3cqZAp">
           <node concept="3uVAMA" id="6NgVmTsHHhz" role="1zxBo5">
             <node concept="XOnhg" id="6NgVmTsHHh$" role="1zc67B">
@@ -983,16 +973,6 @@
                     </node>
                     <node concept="37vLTw" id="38vZLRymEvv" role="37vLTJ">
                       <ref role="3cqZAo" node="38vZLRymBXt" resolve="target" />
-                    </node>
-                  </node>
-                </node>
-                <node concept="2xdQw9" id="38vZLRymVdH" role="3cqZAp">
-                  <node concept="3cpWs3" id="38vZLRymY7L" role="9lYJi">
-                    <node concept="37vLTw" id="38vZLRymZ3Q" role="3uHU7w">
-                      <ref role="3cqZAo" node="38vZLRymBXt" resolve="target" />
-                    </node>
-                    <node concept="Xl_RD" id="38vZLRymVdJ" role="3uHU7B">
-                      <property role="Xl_RC" value="Target: " />
                     </node>
                   </node>
                 </node>
@@ -1128,11 +1108,6 @@
                                   <node concept="2XshWL" id="1EvVh0zQB_W" role="2OqNvi">
                                     <ref role="2WH_rO" node="7abK3lcPL$U" resolve="chooseCurrentTab" />
                                   </node>
-                                </node>
-                              </node>
-                              <node concept="2xdQw9" id="1EvVh0zQjBd" role="3cqZAp">
-                                <node concept="Xl_RD" id="1EvVh0zQjBf" role="9lYJi">
-                                  <property role="Xl_RC" value="Added node as focus" />
                                 </node>
                               </node>
                               <node concept="3cpWs6" id="1EvVh0zQaeW" role="3cqZAp" />
