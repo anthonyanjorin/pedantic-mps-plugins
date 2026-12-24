@@ -2,11 +2,11 @@
 <model ref="r:c6b90f2e-6064-4447-86e8-a535c788a58d(de.anjorin.mps.pedantic.quilter.structure)">
   <persistence version="9" />
   <languages>
-    <use id="63650c59-16c8-498a-99c8-005c7ee9515d" name="jetbrains.mps.lang.access" version="0" />
     <devkit ref="78434eb8-b0e5-444b-850d-e7c4ad2da9ab(jetbrains.mps.devkit.aspect.structure)" />
   </languages>
   <imports>
     <import index="tpce" ref="r:00000000-0000-4000-0000-011c89590292(jetbrains.mps.lang.structure.structure)" />
+    <import index="31f4" ref="r:93e07691-bb7d-4ab6-9848-af788b796eaf(de.anjorin.mps.pedantic.plantuml.structure)" />
     <import index="tpck" ref="r:00000000-0000-4000-0000-011c89590288(jetbrains.mps.lang.core.structure)" implicit="true" />
   </imports>
   <registry>
@@ -17,6 +17,7 @@
       <concept id="1169125787135" name="jetbrains.mps.lang.structure.structure.AbstractConceptDeclaration" flags="ig" index="PkWjJ">
         <property id="6714410169261853888" name="conceptId" index="EcuMT" />
         <property id="4628067390765956802" name="abstract" index="R5$K7" />
+        <property id="5092175715804935370" name="conceptAlias" index="34LRSv" />
         <child id="1071489727083" name="linkDeclaration" index="1TKVEi" />
         <child id="1071489727084" name="propertyDeclaration" index="1TKVEl" />
       </concept>
@@ -24,6 +25,7 @@
         <reference id="1169127628841" name="intfc" index="PrY4T" />
       </concept>
       <concept id="1071489090640" name="jetbrains.mps.lang.structure.structure.ConceptDeclaration" flags="ig" index="1TIwiD">
+        <property id="1096454100552" name="rootable" index="19KtqR" />
         <reference id="1071489389519" name="extends" index="1TJDcQ" />
         <child id="1169129564478" name="implements" index="PzmwI" />
       </concept>
@@ -52,9 +54,13 @@
   <node concept="1TIwiD" id="3a0fNCw_m4N">
     <property role="EcuMT" value="3638978017802674483" />
     <property role="TrG5h" value="Pattern" />
+    <property role="3GE5qa" value="metamodel.patterns" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="PrWs8" id="3a0fNCw_m4O" role="PzmwI">
       <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
+    </node>
+    <node concept="PrWs8" id="7WN1FkFcM5a" role="PzmwI">
+      <ref role="PrY4T" to="31f4:1q2upzjUVF7" resolve="IVisualisable" />
     </node>
     <node concept="1TJgyj" id="3a0fNCw_m58" role="1TKVEi">
       <property role="IQ2ns" value="3638978017802674504" />
@@ -81,7 +87,7 @@
     <property role="EcuMT" value="3638978017802674500" />
     <property role="TrG5h" value="PatternNode" />
     <property role="R5$K7" value="true" />
-    <property role="3GE5qa" value="nodes" />
+    <property role="3GE5qa" value="metamodel.nodes" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyi" id="3a0fNCwRjcq" role="1TKVEl">
       <property role="IQ2nx" value="3638978017807381274" />
@@ -99,7 +105,7 @@
     <property role="EcuMT" value="3638978017802674502" />
     <property role="TrG5h" value="PatternEdge" />
     <property role="R5$K7" value="true" />
-    <property role="3GE5qa" value="edges" />
+    <property role="3GE5qa" value="metamodel.edges" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyi" id="3a0fNCwRjcp" role="1TKVEl">
       <property role="IQ2nx" value="3638978017807381273" />
@@ -118,14 +124,11 @@
       <property role="20lbJX" value="fLJekj4/_1" />
       <ref role="20lvS9" node="3a0fNCw_m54" resolve="PatternNode" />
     </node>
-    <node concept="PrWs8" id="3a0fNCw_m57" role="PzmwI">
-      <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
-    </node>
   </node>
   <node concept="1TIwiD" id="3a0fNCw_m5D">
     <property role="EcuMT" value="3638978017802674537" />
     <property role="TrG5h" value="PrimitiveNode" />
-    <property role="3GE5qa" value="nodes" />
+    <property role="3GE5qa" value="metamodel.nodes" />
     <ref role="1TJDcQ" node="3a0fNCw_m54" resolve="PatternNode" />
     <node concept="1TJgyj" id="3a0fNCwPNdb" role="1TKVEi">
       <property role="IQ2ns" value="3638978017806988107" />
@@ -137,11 +140,11 @@
   <node concept="1TIwiD" id="3a0fNCw_m65">
     <property role="EcuMT" value="3638978017802674565" />
     <property role="TrG5h" value="HigherOrderNode" />
-    <property role="3GE5qa" value="nodes" />
+    <property role="3GE5qa" value="metamodel.nodes" />
     <ref role="1TJDcQ" node="3a0fNCw_m54" resolve="PatternNode" />
     <node concept="1TJgyj" id="3a0fNCwPQRa" role="1TKVEi">
       <property role="IQ2ns" value="3638978017807003082" />
-      <property role="20kJfa" value="type" />
+      <property role="20kJfa" value="pattern" />
       <property role="20lbJX" value="fLJekj4/_1" />
       <ref role="20lvS9" node="3a0fNCw_m4N" resolve="Pattern" />
     </node>
@@ -149,11 +152,11 @@
   <node concept="1TIwiD" id="3a0fNCw_m66">
     <property role="EcuMT" value="3638978017802674566" />
     <property role="TrG5h" value="HigherOrderEdge" />
-    <property role="3GE5qa" value="edges" />
+    <property role="3GE5qa" value="metamodel.edges" />
     <ref role="1TJDcQ" node="3a0fNCw_m56" resolve="PatternEdge" />
     <node concept="1TJgyj" id="3a0fNCwPQRb" role="1TKVEi">
       <property role="IQ2ns" value="3638978017807003083" />
-      <property role="20kJfa" value="type" />
+      <property role="20kJfa" value="pattern" />
       <property role="20lbJX" value="fLJekj4/_1" />
       <ref role="20lvS9" node="3a0fNCw_m4N" resolve="Pattern" />
     </node>
@@ -161,11 +164,11 @@
   <node concept="1TIwiD" id="3a0fNCw_m67">
     <property role="EcuMT" value="3638978017802674567" />
     <property role="TrG5h" value="PrimitiveEdge" />
-    <property role="3GE5qa" value="edges" />
+    <property role="3GE5qa" value="metamodel.edges" />
     <ref role="1TJDcQ" node="3a0fNCw_m56" resolve="PatternEdge" />
     <node concept="1TJgyj" id="3a0fNCwPQrP" role="1TKVEi">
       <property role="IQ2ns" value="3638978017807001333" />
-      <property role="20kJfa" value="type" />
+      <property role="20kJfa" value="link" />
       <property role="20lbJX" value="fLJekj4/_1" />
       <ref role="20lvS9" to="tpce:f_TJgxE" resolve="LinkDeclaration" />
     </node>
@@ -174,16 +177,13 @@
     <property role="EcuMT" value="3638978017802674568" />
     <property role="TrG5h" value="PatternRole" />
     <property role="R5$K7" value="true" />
-    <property role="3GE5qa" value="" />
+    <property role="3GE5qa" value="metamodel.patterns" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
-    <node concept="PrWs8" id="3a0fNCw_m69" role="PzmwI">
-      <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
-    </node>
   </node>
   <node concept="1TIwiD" id="3a0fNCw_m6a">
     <property role="EcuMT" value="3638978017802674570" />
     <property role="TrG5h" value="NodePatternRole" />
-    <property role="3GE5qa" value="nodes" />
+    <property role="3GE5qa" value="metamodel.nodes" />
     <ref role="1TJDcQ" node="3a0fNCw_m68" resolve="PatternRole" />
     <node concept="1TJgyj" id="3a0fNCw_m6b" role="1TKVEi">
       <property role="IQ2ns" value="3638978017802674571" />
@@ -195,7 +195,7 @@
   <node concept="1TIwiD" id="3a0fNCw_m6c">
     <property role="EcuMT" value="3638978017802674572" />
     <property role="TrG5h" value="EdgePatternRole" />
-    <property role="3GE5qa" value="edges" />
+    <property role="3GE5qa" value="metamodel.edges" />
     <ref role="1TJDcQ" node="3a0fNCw_m68" resolve="PatternRole" />
     <node concept="1TJgyj" id="3a0fNCw_m6d" role="1TKVEi">
       <property role="IQ2ns" value="3638978017802674573" />
@@ -208,6 +208,67 @@
       <property role="20kJfa" value="intfTrg" />
       <property role="20lbJX" value="fLJekj4/_1" />
       <ref role="20lvS9" node="3a0fNCw_m54" resolve="PatternNode" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="7WN1FkF6uCL">
+    <property role="EcuMT" value="9165677041811057201" />
+    <property role="TrG5h" value="Quilt" />
+    <property role="19KtqR" value="true" />
+    <property role="34LRSv" value="A quilt (a collection of patterns)" />
+    <property role="3GE5qa" value="metamodel" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="PrWs8" id="7WN1FkF6uCM" role="PzmwI">
+      <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
+    </node>
+    <node concept="1TJgyj" id="7WN1FkF6uCN" role="1TKVEi">
+      <property role="IQ2ns" value="9165677041811057203" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="patterns" />
+      <property role="20lbJX" value="fLJekj5/_0__n" />
+      <ref role="20lvS9" node="3a0fNCw_m4N" resolve="Pattern" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="7WN1FkGcIRy">
+    <property role="EcuMT" value="9165677041829473762" />
+    <property role="TrG5h" value="QuilterType" />
+    <property role="3GE5qa" value="typesystem" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+  </node>
+  <node concept="1TIwiD" id="7WN1FkGcIRC">
+    <property role="EcuMT" value="9165677041829473768" />
+    <property role="3GE5qa" value="typesystem" />
+    <property role="TrG5h" value="NodeType" />
+    <ref role="1TJDcQ" node="7WN1FkGcIRy" resolve="QuilterType" />
+    <node concept="1TJgyj" id="7WN1FkGcISX" role="1TKVEi">
+      <property role="IQ2ns" value="9165677041829473853" />
+      <property role="20kJfa" value="target" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" to="tpce:h0PkWnZ" resolve="AbstractConceptDeclaration" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="7WN1FkGcIRD">
+    <property role="EcuMT" value="9165677041829473769" />
+    <property role="3GE5qa" value="typesystem" />
+    <property role="TrG5h" value="EdgeType" />
+    <ref role="1TJDcQ" node="7WN1FkGcIRy" resolve="QuilterType" />
+    <node concept="1TJgyj" id="7WN1FkGym_S" role="1TKVEi">
+      <property role="IQ2ns" value="9165677041835141496" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="src" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="7WN1FkGcIRC" resolve="NodeType" />
+    </node>
+    <node concept="1TJgyj" id="7WN1FkGym_T" role="1TKVEi">
+      <property role="IQ2ns" value="9165677041835141497" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="trg" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="7WN1FkGcIRC" resolve="NodeType" />
+    </node>
+    <node concept="1TJgyi" id="7WN1FkGdlKH" role="1TKVEl">
+      <property role="IQ2nx" value="9165677041829633069" />
+      <property role="TrG5h" value="relName" />
+      <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
     </node>
   </node>
 </model>
