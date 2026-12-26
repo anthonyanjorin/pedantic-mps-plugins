@@ -52,51 +52,22 @@
     </node>
     <node concept="1TJgyj" id="7WN1FkEYO4j" role="1TKVEi">
       <property role="IQ2ns" value="9165677041809047827" />
-      <property role="TrG5h" value="fields" />
-      <property role="20kJfa" value="fields" />
+      <property role="TrG5h" value="rows" />
+      <property role="20kJfa" value="rows" />
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <property role="20lbJX" value="fLJekj5/_0__n" />
-      <ref role="20lvS9" node="7WN1FkEYO3O" resolve="Field" />
-    </node>
-    <node concept="1TJgyj" id="7WN1FkEYO4m" role="1TKVEi">
-      <property role="IQ2ns" value="9165677041809047830" />
-      <property role="TrG5h" value="entities" />
-      <property role="20kJfa" value="entities" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <property role="20lbJX" value="fLJekj5/_0__n" />
-      <ref role="20lvS9" node="7WN1FkEYO3P" resolve="Entity" />
+      <ref role="20lvS9" node="7WN1FkHTaGs" resolve="Row" />
     </node>
   </node>
   <node concept="1TIwiD" id="7WN1FkEYO3O">
     <property role="EcuMT" value="9165677041809047796" />
     <property role="TrG5h" value="Field" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
-    <node concept="PrWs8" id="7WN1FkEYO4a" role="PzmwI">
-      <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
-    </node>
-    <node concept="1TJgyj" id="7WN1FkEYO4s" role="1TKVEi">
-      <property role="IQ2ns" value="9165677041809047836" />
-      <property role="TrG5h" value="up" />
-      <property role="20kJfa" value="up" />
-      <ref role="20lvS9" node="7WN1FkEYO3O" resolve="Field" />
-    </node>
-    <node concept="1TJgyj" id="7WN1FkEYO4v" role="1TKVEi">
-      <property role="IQ2ns" value="9165677041809047839" />
-      <property role="TrG5h" value="down" />
-      <property role="20kJfa" value="down" />
-      <ref role="20lvS9" node="7WN1FkEYO3O" resolve="Field" />
-    </node>
-    <node concept="1TJgyj" id="7WN1FkEYO4y" role="1TKVEi">
-      <property role="IQ2ns" value="9165677041809047842" />
-      <property role="TrG5h" value="left" />
-      <property role="20kJfa" value="left" />
-      <ref role="20lvS9" node="7WN1FkEYO3O" resolve="Field" />
-    </node>
-    <node concept="1TJgyj" id="7WN1FkEYO4_" role="1TKVEi">
-      <property role="IQ2ns" value="9165677041809047845" />
-      <property role="TrG5h" value="right" />
-      <property role="20kJfa" value="right" />
-      <ref role="20lvS9" node="7WN1FkEYO3O" resolve="Field" />
+    <node concept="1TJgyj" id="7WN1FkHUJxC" role="1TKVEi">
+      <property role="IQ2ns" value="9165677041858312296" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20kJfa" value="entity" />
+      <ref role="20lvS9" node="7WN1FkEYO3P" resolve="Entity" />
     </node>
   </node>
   <node concept="1TIwiD" id="7WN1FkEYO3P">
@@ -104,16 +75,6 @@
     <property role="TrG5h" value="Entity" />
     <property role="R5$K7" value="true" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
-    <node concept="PrWs8" id="7WN1FkEYO4d" role="PzmwI">
-      <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
-    </node>
-    <node concept="1TJgyj" id="7WN1FkEYO4p" role="1TKVEi">
-      <property role="IQ2ns" value="9165677041809047833" />
-      <property role="TrG5h" value="on" />
-      <property role="20kJfa" value="on" />
-      <property role="20lbJX" value="fLJekj4/_1" />
-      <ref role="20lvS9" node="7WN1FkEYO3O" resolve="Field" />
-    </node>
   </node>
   <node concept="1TIwiD" id="7WN1FkEYO3Q">
     <property role="EcuMT" value="9165677041809047798" />
@@ -134,6 +95,18 @@
     <property role="EcuMT" value="9165677041809047800" />
     <property role="TrG5h" value="Marble" />
     <ref role="1TJDcQ" node="7WN1FkEYO3P" resolve="Entity" />
+  </node>
+  <node concept="1TIwiD" id="7WN1FkHTaGs">
+    <property role="EcuMT" value="9165677041857899292" />
+    <property role="TrG5h" value="Row" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="1TJgyj" id="7WN1FkHTaGt" role="1TKVEi">
+      <property role="IQ2ns" value="9165677041857899293" />
+      <property role="20kJfa" value="fields" />
+      <property role="20lmBu" value="fLJjDmT/aggregation" />
+      <property role="20lbJX" value="fLJekj5/_0__n" />
+      <ref role="20lvS9" node="7WN1FkEYO3O" resolve="Field" />
+    </node>
   </node>
 </model>
 

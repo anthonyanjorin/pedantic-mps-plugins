@@ -233,12 +233,15 @@
     <property role="TrG5h" value="QuilterType" />
     <property role="3GE5qa" value="typesystem" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
+    <node concept="PrWs8" id="3olNhglT6LD" role="PzmwI">
+      <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
+    </node>
   </node>
   <node concept="1TIwiD" id="7WN1FkGcIRC">
     <property role="EcuMT" value="9165677041829473768" />
-    <property role="3GE5qa" value="typesystem" />
-    <property role="TrG5h" value="NodeType" />
-    <ref role="1TJDcQ" node="7WN1FkGcIRy" resolve="QuilterType" />
+    <property role="3GE5qa" value="typesystem.nodes" />
+    <property role="TrG5h" value="PrimitiveNodeType" />
+    <ref role="1TJDcQ" node="3olNhglSi6p" resolve="NodeType" />
     <node concept="1TJgyj" id="7WN1FkGcISX" role="1TKVEi">
       <property role="IQ2ns" value="9165677041829473853" />
       <property role="20kJfa" value="target" />
@@ -248,27 +251,62 @@
   </node>
   <node concept="1TIwiD" id="7WN1FkGcIRD">
     <property role="EcuMT" value="9165677041829473769" />
-    <property role="3GE5qa" value="typesystem" />
+    <property role="3GE5qa" value="typesystem.edges" />
     <property role="TrG5h" value="EdgeType" />
     <ref role="1TJDcQ" node="7WN1FkGcIRy" resolve="QuilterType" />
-    <node concept="1TJgyj" id="7WN1FkGym_S" role="1TKVEi">
-      <property role="IQ2ns" value="9165677041835141496" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
+    <node concept="1TJgyj" id="3olNhglSiuK" role="1TKVEi">
+      <property role="IQ2ns" value="3897246538709149616" />
       <property role="20kJfa" value="src" />
       <property role="20lbJX" value="fLJekj4/_1" />
-      <ref role="20lvS9" node="7WN1FkGcIRC" resolve="NodeType" />
+      <ref role="20lvS9" node="3a0fNCw_m54" resolve="PatternNode" />
     </node>
-    <node concept="1TJgyj" id="7WN1FkGym_T" role="1TKVEi">
-      <property role="IQ2ns" value="9165677041835141497" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
+    <node concept="1TJgyj" id="3olNhglSiuM" role="1TKVEi">
+      <property role="IQ2ns" value="3897246538709149618" />
       <property role="20kJfa" value="trg" />
       <property role="20lbJX" value="fLJekj4/_1" />
-      <ref role="20lvS9" node="7WN1FkGcIRC" resolve="NodeType" />
+      <ref role="20lvS9" node="3a0fNCw_m54" resolve="PatternNode" />
     </node>
-    <node concept="1TJgyi" id="7WN1FkGdlKH" role="1TKVEl">
-      <property role="IQ2nx" value="9165677041829633069" />
-      <property role="TrG5h" value="relName" />
-      <ref role="AX2Wp" to="tpck:fKAOsGN" resolve="string" />
+  </node>
+  <node concept="1TIwiD" id="3olNhglSi6o">
+    <property role="EcuMT" value="3897246538709148056" />
+    <property role="3GE5qa" value="typesystem.nodes" />
+    <property role="TrG5h" value="HigherOrderNodeType" />
+    <ref role="1TJDcQ" node="3olNhglSi6p" resolve="NodeType" />
+    <node concept="1TJgyj" id="3olNhglSiuL" role="1TKVEi">
+      <property role="IQ2ns" value="3897246538709149617" />
+      <property role="20kJfa" value="role" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="3a0fNCw_m6a" resolve="NodePatternRole" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="3olNhglSi6p">
+    <property role="EcuMT" value="3897246538709148057" />
+    <property role="3GE5qa" value="typesystem.nodes" />
+    <property role="TrG5h" value="NodeType" />
+    <ref role="1TJDcQ" node="7WN1FkGcIRy" resolve="QuilterType" />
+  </node>
+  <node concept="1TIwiD" id="3olNhglSiuN">
+    <property role="EcuMT" value="3897246538709149619" />
+    <property role="3GE5qa" value="typesystem.edges" />
+    <property role="TrG5h" value="PrimitiveEdgeType" />
+    <ref role="1TJDcQ" node="7WN1FkGcIRD" resolve="EdgeType" />
+    <node concept="1TJgyj" id="3olNhglSiuO" role="1TKVEi">
+      <property role="IQ2ns" value="3897246538709149620" />
+      <property role="20kJfa" value="link" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" to="tpce:f_TJgxE" resolve="LinkDeclaration" />
+    </node>
+  </node>
+  <node concept="1TIwiD" id="3olNhglSiuP">
+    <property role="EcuMT" value="3897246538709149621" />
+    <property role="3GE5qa" value="typesystem.edges" />
+    <property role="TrG5h" value="HigherOrderEdgeType" />
+    <ref role="1TJDcQ" node="7WN1FkGcIRD" resolve="EdgeType" />
+    <node concept="1TJgyj" id="3olNhglSiuQ" role="1TKVEi">
+      <property role="IQ2ns" value="3897246538709149622" />
+      <property role="20kJfa" value="role" />
+      <property role="20lbJX" value="fLJekj4/_1" />
+      <ref role="20lvS9" node="3a0fNCw_m6c" resolve="EdgePatternRole" />
     </node>
   </node>
 </model>

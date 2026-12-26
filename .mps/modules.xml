@@ -5,7 +5,8 @@
       <modulePath path="$PROJECT_DIR$/plantuml/languages/de.anjorin.mps.pedantic.plantuml/de.anjorin.mps.pedantic.plantuml.mpl" folder="Pedantic.PlantUML" />
       <modulePath path="$PROJECT_DIR$/plantuml/solutions/de.anjorin.mps.pedantic.plantuml.docu/de.anjorin.mps.pedantic.plantuml.docu.msd" folder="Pedantic.PlantUML" />
       <modulePath path="$PROJECT_DIR$/plantuml/solutions/de.anjorin.mps.pedantic.plantuml.pluginSolution/de.anjorin.mps.pedantic.plantuml.pluginSolution.msd" folder="Pedantic.PlantUML" />
-      <modulePath path="$PROJECT_DIR$/quilter/de.anjorin.mps.pedantic.quilter.examples.pacman/de.anjorin.mps.pedantic.quilter.examples.pacman.mpl" folder="Pedantic.Quilter" />
+      <modulePath path="$PROJECT_DIR$/quilter/languages/de.anjorin.mps.pedantic.quilter.examples.pacman/de.anjorin.mps.pedantic.quilter.examples.pacman.mpl" folder="Pedantic.Quilter" />
+      <modulePath path="$PROJECT_DIR$/quilter/languages/de.anjorin.mps.pedantic.quilter.examples.workplace/de.anjorin.mps.pedantic.quilter.examples.workplace.mpl" folder="Pedantic.Quilter" />
       <modulePath path="$PROJECT_DIR$/quilter/languages/de.anjorin.mps.pedantic.quilter/de.anjorin.mps.pedantic.quilter.mpl" folder="Pedantic.Quilter" />
       <modulePath path="$PROJECT_DIR$/quilter/solutions/de.anjorin.mps.pedantic.quilter.tests/de.anjorin.mps.pedantic.quilter.tests.msd" folder="Pedantic.Quilter" />
     </projectModules>
