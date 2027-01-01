@@ -21,6 +21,7 @@
         <child id="1071489727083" name="linkDeclaration" index="1TKVEi" />
         <child id="1071489727084" name="propertyDeclaration" index="1TKVEl" />
       </concept>
+      <concept id="1169125989551" name="jetbrains.mps.lang.structure.structure.InterfaceConceptDeclaration" flags="ig" index="PlHQZ" />
       <concept id="1169127622168" name="jetbrains.mps.lang.structure.structure.InterfaceConceptReference" flags="ig" index="PrWs8">
         <reference id="1169127628841" name="intfc" index="PrY4T" />
       </concept>
@@ -89,16 +90,11 @@
     <property role="R5$K7" value="true" />
     <property role="3GE5qa" value="metamodel.nodes" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
-    <node concept="1TJgyi" id="3a0fNCwRjcq" role="1TKVEl">
-      <property role="IQ2nx" value="3638978017807381274" />
-      <property role="TrG5h" value="negationIndex" />
-      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
-      <node concept="t5JxF" id="3a0fNCwRjcr" role="lGtFl">
-        <property role="t5JxN" value="0 means positive, &gt; 0 means belonging to the negated pattern with that index" />
-      </node>
-    </node>
     <node concept="PrWs8" id="3a0fNCw_m55" role="PzmwI">
       <ref role="PrY4T" to="tpck:h0TrEE$" resolve="INamedConcept" />
+    </node>
+    <node concept="PrWs8" id="3olNhgmGI3r" role="PzmwI">
+      <ref role="PrY4T" node="3olNhgmGI3m" resolve="GraphElement" />
     </node>
   </node>
   <node concept="1TIwiD" id="3a0fNCw_m56">
@@ -107,11 +103,6 @@
     <property role="R5$K7" value="true" />
     <property role="3GE5qa" value="metamodel.edges" />
     <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
-    <node concept="1TJgyi" id="3a0fNCwRjcp" role="1TKVEl">
-      <property role="IQ2nx" value="3638978017807381273" />
-      <property role="TrG5h" value="negated" />
-      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
-    </node>
     <node concept="1TJgyj" id="3a0fNCwRi_Q" role="1TKVEi">
       <property role="IQ2ns" value="3638978017807378806" />
       <property role="20kJfa" value="src" />
@@ -123,6 +114,9 @@
       <property role="20kJfa" value="trg" />
       <property role="20lbJX" value="fLJekj4/_1" />
       <ref role="20lvS9" node="3a0fNCw_m54" resolve="PatternNode" />
+    </node>
+    <node concept="PrWs8" id="3olNhgmGI3u" role="PzmwI">
+      <ref role="PrY4T" node="3olNhgmGI3m" resolve="GraphElement" />
     </node>
   </node>
   <node concept="1TIwiD" id="3a0fNCw_m5D">
@@ -307,6 +301,24 @@
       <property role="20kJfa" value="role" />
       <property role="20lbJX" value="fLJekj4/_1" />
       <ref role="20lvS9" node="3a0fNCw_m6c" resolve="EdgePatternRole" />
+    </node>
+  </node>
+  <node concept="PlHQZ" id="3olNhgmGI3m">
+    <property role="EcuMT" value="3897246538722894038" />
+    <property role="3GE5qa" value="metamodel.patterns" />
+    <property role="TrG5h" value="GraphElement" />
+    <node concept="1TJgyi" id="3olNhgmGI3n" role="1TKVEl">
+      <property role="IQ2nx" value="3897246538722894039" />
+      <property role="TrG5h" value="negationIndex" />
+      <ref role="AX2Wp" to="tpck:fKAQMTA" resolve="integer" />
+      <node concept="t5JxF" id="3olNhgmGI3o" role="lGtFl">
+        <property role="t5JxN" value="0 means positive, &gt; 0 means belonging to the negated pattern with that index" />
+      </node>
+    </node>
+    <node concept="1TJgyi" id="3olNhgmGI3p" role="1TKVEl">
+      <property role="IQ2nx" value="3897246538722894041" />
+      <property role="TrG5h" value="negated" />
+      <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
     </node>
   </node>
 </model>

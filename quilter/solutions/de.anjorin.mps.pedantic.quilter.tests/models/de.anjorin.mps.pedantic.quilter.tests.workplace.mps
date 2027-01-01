@@ -38,6 +38,9 @@
       <concept id="3638978017802674565" name="de.anjorin.mps.pedantic.quilter.structure.HigherOrderNode" flags="ng" index="i5lUZ">
         <reference id="3638978017807003082" name="pattern" index="ilPbK" />
       </concept>
+      <concept id="3897246538722894038" name="de.anjorin.mps.pedantic.quilter.structure.GraphElement" flags="ngI" index="wDMR2">
+        <property id="3897246538722894041" name="negated" index="wDMRd" />
+      </concept>
       <concept id="9165677041811057201" name="de.anjorin.mps.pedantic.quilter.structure.Quilt" flags="ng" index="1kaIM4">
         <child id="9165677041811057203" name="patterns" index="1kaIM6" />
       </concept>
@@ -160,10 +163,12 @@
       <property role="TrG5h" value="loneLiason" />
       <node concept="i5lUZ" id="3olNhglS4zQ" role="i5lTM">
         <property role="TrG5h" value="c1" />
+        <property role="wDMRd" value="true" />
         <ref role="ilPbK" node="3olNhglS4t1" resolve="CoreTeam" />
       </node>
       <node concept="i5lUZ" id="3olNhglS4$u" role="i5lTM">
         <property role="TrG5h" value="c2" />
+        <property role="wDMRd" value="true" />
         <ref role="ilPbK" node="3olNhglS4t1" resolve="CoreTeam" />
       </node>
       <node concept="i5lTj" id="3olNhglS4$I" role="i5lTM">
@@ -189,6 +194,7 @@
       <property role="TrG5h" value="bottleNeck" />
       <node concept="i5lUZ" id="3olNhglScQc" role="i5lTM">
         <property role="TrG5h" value="c1" />
+        <property role="wDMRd" value="true" />
         <ref role="ilPbK" node="3olNhglS4t1" resolve="CoreTeam" />
       </node>
       <node concept="i5lUZ" id="3olNhglScQK" role="i5lTM">

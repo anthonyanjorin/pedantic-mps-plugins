@@ -26,6 +26,10 @@
       <concept id="1080736578640" name="jetbrains.mps.lang.editor.structure.BaseEditorComponent" flags="ig" index="2wURMF">
         <child id="1080736633877" name="cellModel" index="2wV5jI" />
       </concept>
+      <concept id="1078938745671" name="jetbrains.mps.lang.editor.structure.EditorComponentDeclaration" flags="ig" index="PKFIW" />
+      <concept id="1078939183254" name="jetbrains.mps.lang.editor.structure.CellModel_Component" flags="sg" stub="3162947552742194261" index="PMmxH">
+        <reference id="1078939183255" name="editorComponent" index="PMmxG" />
+      </concept>
       <concept id="1186402211651" name="jetbrains.mps.lang.editor.structure.StyleSheet" flags="ng" index="V5hpn">
         <child id="1186402402630" name="styles" index="V601i" />
       </concept>
@@ -39,6 +43,9 @@
       <concept id="1186414536763" name="jetbrains.mps.lang.editor.structure.BooleanStyleSheetItem" flags="ln" index="VOi$J">
         <property id="1186414551515" name="flag" index="VOm3f" />
       </concept>
+      <concept id="1186415722038" name="jetbrains.mps.lang.editor.structure.FontSizeStyleClassItem" flags="ln" index="VSNWy">
+        <property id="1221209241505" name="value" index="1lJzqX" />
+      </concept>
       <concept id="1233758997495" name="jetbrains.mps.lang.editor.structure.PunctuationLeftStyleClassItem" flags="ln" index="11L4FC" />
       <concept id="1233759184865" name="jetbrains.mps.lang.editor.structure.PunctuationRightStyleClassItem" flags="ln" index="11LMrY" />
       <concept id="3383245079137382180" name="jetbrains.mps.lang.editor.structure.StyleClass" flags="ig" index="14StLt" />
@@ -51,11 +58,19 @@
       <concept id="1236262245656" name="jetbrains.mps.lang.editor.structure.MatchingLabelStyleClassItem" flags="ln" index="3mYdg7">
         <property id="1238091709220" name="labelName" index="1413C4" />
       </concept>
+      <concept id="1223387125302" name="jetbrains.mps.lang.editor.structure.QueryFunction_Boolean" flags="in" index="3nzxsE" />
       <concept id="1088185857835" name="jetbrains.mps.lang.editor.structure.InlineEditorComponent" flags="ig" index="1sVBvm" />
+      <concept id="9122903797336200704" name="jetbrains.mps.lang.editor.structure.ApplyStyleClassCondition" flags="lg" index="1uO$qF">
+        <child id="9122903797336200706" name="query" index="1uO$qD" />
+      </concept>
+      <concept id="9122903797312246523" name="jetbrains.mps.lang.editor.structure.StyleReference" flags="ng" index="1wgc9g">
+        <reference id="9122903797312247166" name="style" index="1wgcnl" />
+      </concept>
       <concept id="1139848536355" name="jetbrains.mps.lang.editor.structure.CellModel_WithRole" flags="ng" index="1$h60E">
         <property id="1214560368769" name="emptyNoTargetText" index="39s7Ar" />
         <property id="1139852716018" name="noTargetText" index="1$x2rV" />
         <property id="1140017977771" name="readOnly" index="1Intyy" />
+        <property id="1140114345053" name="allowEmptyText" index="1O74Pk" />
         <reference id="1140103550593" name="relationDeclaration" index="1NtTu8" />
       </concept>
       <concept id="1073389214265" name="jetbrains.mps.lang.editor.structure.EditorCellModel" flags="ng" index="3EYTF0">
@@ -82,6 +97,9 @@
         <child id="1088612958265" name="ifTrueCellModel" index="1QoS34" />
         <child id="1088612973955" name="ifFalseCellModel" index="1QoVPY" />
       </concept>
+      <concept id="1950447826681509042" name="jetbrains.mps.lang.editor.structure.ApplyStyleClass" flags="lg" index="3Xmtl4">
+        <child id="1950447826683828796" name="target" index="3XvnJa" />
+      </concept>
       <concept id="1166049232041" name="jetbrains.mps.lang.editor.structure.AbstractComponent" flags="ng" index="1XWOmA">
         <reference id="1166049300910" name="conceptDeclaration" index="1XX52x" />
       </concept>
@@ -100,15 +118,30 @@
       <concept id="1068580123136" name="jetbrains.mps.baseLanguage.structure.StatementList" flags="sn" stub="5293379017992965193" index="3clFbS">
         <child id="1068581517665" name="statement" index="3cqZAp" />
       </concept>
+      <concept id="1081773326031" name="jetbrains.mps.baseLanguage.structure.BinaryOperation" flags="nn" index="3uHJSO">
+        <child id="1081773367579" name="rightExpression" index="3uHU7w" />
+        <child id="1081773367580" name="leftExpression" index="3uHU7B" />
+      </concept>
+      <concept id="1080120340718" name="jetbrains.mps.baseLanguage.structure.AndExpression" flags="nn" index="1Wc70l" />
     </language>
     <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
       <concept id="1177026924588" name="jetbrains.mps.lang.smodel.structure.RefConcept_Reference" flags="nn" index="chp4Y">
         <reference id="1177026940964" name="conceptDeclaration" index="cht4Q" />
       </concept>
+      <concept id="2396822768958367367" name="jetbrains.mps.lang.smodel.structure.AbstractTypeCastExpression" flags="nn" index="$5XWr">
+        <child id="6733348108486823193" name="leftExpression" index="1m5AlR" />
+        <child id="3906496115198199033" name="conceptArgument" index="3oSUPX" />
+      </concept>
       <concept id="1139621453865" name="jetbrains.mps.lang.smodel.structure.Node_IsInstanceOfOperation" flags="nn" index="1mIQ4w">
         <child id="1177027386292" name="conceptArgument" index="cj9EA" />
       </concept>
       <concept id="1172008320231" name="jetbrains.mps.lang.smodel.structure.Node_IsNotNullOperation" flags="nn" index="3x8VRR" />
+      <concept id="1140137987495" name="jetbrains.mps.lang.smodel.structure.SNodeTypeCastExpression" flags="nn" index="1PxgMI">
+        <property id="1238684351431" name="asCast" index="1BlNFB" />
+      </concept>
+      <concept id="1138056022639" name="jetbrains.mps.lang.smodel.structure.SPropertyAccess" flags="nn" index="3TrcHB">
+        <reference id="1138056395725" name="property" index="3TsBF5" />
+      </concept>
       <concept id="1138056143562" name="jetbrains.mps.lang.smodel.structure.SLinkAccess" flags="nn" index="3TrEf2">
         <reference id="1138056516764" name="link" index="3Tt5mk" />
       </concept>
@@ -298,6 +331,7 @@
     <property role="3GE5qa" value="metamodel.nodes" />
     <ref role="1XX52x" to="o1qp:3a0fNCw_m5D" resolve="PrimitiveNode" />
     <node concept="3EZMnI" id="3a0fNCwSMdh" role="2wV5jI">
+      <ref role="1k5W1q" node="3olNhgmIaIe" resolve="Negatable" />
       <node concept="l2Vlx" id="3a0fNCwSMdi" role="2iSdaV" />
       <node concept="3F0A7n" id="3a0fNCwSMdk" role="3EZMnx">
         <ref role="1NtTu8" to="tpck:h0TrG11" resolve="name" />
@@ -306,6 +340,9 @@
       <node concept="3F0ifn" id="3a0fNCwSMdE" role="3EZMnx">
         <property role="3F0ifm" value=":" />
         <node concept="11LMrY" id="7WN1FkFaykY" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+        <node concept="11L4FC" id="3olNhgmNUAH" role="3F10Kt">
           <property role="VOm3f" value="true" />
         </node>
       </node>
@@ -319,22 +356,26 @@
           </node>
         </node>
       </node>
+      <node concept="PMmxH" id="3olNhgmGITQ" role="3EZMnx">
+        <ref role="PMmxG" node="3olNhgmGI3i" resolve="NegativeIndex" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="3a0fNCwSMfa">
     <property role="3GE5qa" value="metamodel.nodes" />
     <ref role="1XX52x" to="o1qp:3a0fNCw_m65" resolve="HigherOrderNode" />
     <node concept="3EZMnI" id="3a0fNCwSMfc" role="2wV5jI">
+      <ref role="1k5W1q" node="3olNhgmIaIe" resolve="Negatable" />
       <node concept="l2Vlx" id="3a0fNCwSMfd" role="2iSdaV" />
       <node concept="3F0A7n" id="3a0fNCwSMff" role="3EZMnx">
         <ref role="1NtTu8" to="tpck:h0TrG11" resolve="name" />
-        <node concept="Vb9p2" id="7WN1FkGGUe3" role="3F10Kt">
-          <property role="Vbekb" value="g1_kEg4/ITALIC" />
-        </node>
       </node>
       <node concept="3F0ifn" id="3a0fNCwSMf_" role="3EZMnx">
         <property role="3F0ifm" value=":" />
-        <node concept="11LMrY" id="7WN1FkG9lJp" role="3F10Kt">
+        <node concept="11LMrY" id="3olNhgmOgGG" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+        <node concept="11L4FC" id="3olNhgmOgGH" role="3F10Kt">
           <property role="VOm3f" value="true" />
         </node>
       </node>
@@ -348,12 +389,16 @@
           </node>
         </node>
       </node>
+      <node concept="PMmxH" id="3olNhgmGIMi" role="3EZMnx">
+        <ref role="PMmxG" node="3olNhgmGI3i" resolve="NegativeIndex" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="3a0fNCwSMgt">
     <property role="3GE5qa" value="metamodel.edges" />
     <ref role="1XX52x" to="o1qp:3a0fNCw_m67" resolve="PrimitiveEdge" />
     <node concept="3EZMnI" id="3a0fNCwSMgv" role="2wV5jI">
+      <ref role="1k5W1q" node="3olNhgmIaIe" resolve="Negatable" />
       <node concept="l2Vlx" id="3a0fNCwSMgw" role="2iSdaV" />
       <node concept="1iCGBv" id="3a0fNCwSMgF" role="3EZMnx">
         <ref role="1NtTu8" to="o1qp:3a0fNCwRi_Q" resolve="src" />
@@ -396,6 +441,9 @@
             <ref role="1k5W1q" node="7WN1FkFaTKv" resolve="VariableReference" />
           </node>
         </node>
+      </node>
+      <node concept="PMmxH" id="3olNhgmGIEI" role="3EZMnx">
+        <ref role="PMmxG" node="3olNhgmGI3i" resolve="NegativeIndex" />
       </node>
     </node>
   </node>
@@ -470,6 +518,48 @@
       <property role="TrG5h" value="KeyWord" />
       <node concept="VechU" id="7WN1FkFbOr_" role="3F10Kt">
         <property role="Vb096" value="fLwANPp/orange" />
+      </node>
+    </node>
+    <node concept="14StLt" id="3olNhgmIxsG" role="V601i">
+      <property role="TrG5h" value="Negated" />
+      <node concept="Vb9p2" id="3olNhgmIx_B" role="3F10Kt">
+        <property role="Vbekb" value="g1_tSyq/BOLD_ITALIC" />
+      </node>
+    </node>
+    <node concept="14StLt" id="3olNhgmIaIe" role="V601i">
+      <property role="TrG5h" value="Negatable" />
+      <node concept="1uO$qF" id="3olNhgmI9DG" role="3F10Kt">
+        <node concept="3nzxsE" id="3olNhgmI9DH" role="1uO$qD">
+          <node concept="3clFbS" id="3olNhgmI9DI" role="2VODD2">
+            <node concept="3clFbF" id="3olNhgmI9I_" role="3cqZAp">
+              <node concept="1Wc70l" id="3olNhgmIz2L" role="3clFbG">
+                <node concept="2OqwBi" id="3olNhgmI$jD" role="3uHU7w">
+                  <node concept="1PxgMI" id="3olNhgmIzgn" role="2Oq$k0">
+                    <property role="1BlNFB" value="true" />
+                    <node concept="chp4Y" id="3olNhgmIzC8" role="3oSUPX">
+                      <ref role="cht4Q" to="o1qp:3olNhgmGI3m" resolve="GraphElement" />
+                    </node>
+                    <node concept="pncrf" id="3olNhgmIz3T" role="1m5AlR" />
+                  </node>
+                  <node concept="3TrcHB" id="3olNhgmI$mG" role="2OqNvi">
+                    <ref role="3TsBF5" to="o1qp:3olNhgmGI3p" resolve="negated" />
+                  </node>
+                </node>
+                <node concept="2OqwBi" id="3olNhgmIyjU" role="3uHU7B">
+                  <node concept="pncrf" id="3olNhgmIyj3" role="2Oq$k0" />
+                  <node concept="1mIQ4w" id="3olNhgmIyzZ" role="2OqNvi">
+                    <node concept="chp4Y" id="3olNhgmIyAv" role="cj9EA">
+                      <ref role="cht4Q" to="o1qp:3olNhgmGI3m" resolve="GraphElement" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1wgc9g" id="3olNhgmI9DJ" role="3XvnJa">
+          <ref role="1wgcnl" node="3olNhgmIxsG" resolve="Negated" />
+        </node>
       </node>
     </node>
   </node>
@@ -550,6 +640,7 @@
     <property role="3GE5qa" value="metamodel.edges" />
     <ref role="1XX52x" to="o1qp:3a0fNCw_m66" resolve="HigherOrderEdge" />
     <node concept="3EZMnI" id="7WN1FkG9Agr" role="2wV5jI">
+      <ref role="1k5W1q" node="3olNhgmIaIe" resolve="Negatable" />
       <node concept="l2Vlx" id="7WN1FkG9Ags" role="2iSdaV" />
       <node concept="1iCGBv" id="7WN1FkG9AgA" role="3EZMnx">
         <ref role="1NtTu8" to="o1qp:3a0fNCwRi_Q" resolve="src" />
@@ -590,6 +681,46 @@
             <property role="1Intyy" value="true" />
             <ref role="1NtTu8" to="tpck:h0TrG11" resolve="name" />
             <ref role="1k5W1q" node="7WN1FkFaTKv" resolve="VariableReference" />
+          </node>
+        </node>
+      </node>
+      <node concept="PMmxH" id="3olNhgmGIuH" role="3EZMnx">
+        <ref role="PMmxG" node="3olNhgmGI3i" resolve="NegativeIndex" />
+      </node>
+    </node>
+  </node>
+  <node concept="PKFIW" id="3olNhgmGI3i">
+    <property role="3GE5qa" value="metamodel" />
+    <property role="TrG5h" value="NegativeIndex" />
+    <ref role="1XX52x" to="o1qp:3olNhgmGI3m" resolve="GraphElement" />
+    <node concept="3EZMnI" id="3olNhgmGIfZ" role="2wV5jI">
+      <node concept="l2Vlx" id="3olNhgmGIg0" role="2iSdaV" />
+      <node concept="3F0ifn" id="3olNhgmGIg3" role="3EZMnx">
+        <property role="3F0ifm" value="⛔" />
+        <node concept="11LMrY" id="3olNhgmLGrl" role="3F10Kt">
+          <property role="VOm3f" value="true" />
+        </node>
+      </node>
+      <node concept="3F0A7n" id="3olNhgmGIg4" role="3EZMnx">
+        <property role="1$x2rV" value="0" />
+        <property role="1O74Pk" value="true" />
+        <ref role="1NtTu8" to="o1qp:3olNhgmGI3n" resolve="negationIndex" />
+        <node concept="VechU" id="3olNhgmGIg5" role="3F10Kt">
+          <property role="Vb096" value="fLJRk5_/gray" />
+        </node>
+        <node concept="VSNWy" id="3olNhgmGIg7" role="3F10Kt">
+          <property role="1lJzqX" value="9" />
+        </node>
+      </node>
+      <node concept="pkWqt" id="3olNhgmGIg8" role="pqm2j">
+        <node concept="3clFbS" id="3olNhgmGIg9" role="2VODD2">
+          <node concept="3clFbF" id="3olNhgmGIga" role="3cqZAp">
+            <node concept="2OqwBi" id="3olNhgmGIgb" role="3clFbG">
+              <node concept="pncrf" id="3olNhgmGIgc" role="2Oq$k0" />
+              <node concept="3TrcHB" id="3olNhgmGIgd" role="2OqNvi">
+                <ref role="3TsBF5" to="o1qp:3olNhgmGI3p" resolve="negated" />
+              </node>
+            </node>
           </node>
         </node>
       </node>
