@@ -329,7 +329,7 @@
           <node concept="2OqwBi" id="3olNhgmFyCS" role="3clFbw">
             <node concept="2Sf5sV" id="3olNhgmFyCT" role="2Oq$k0" />
             <node concept="3TrcHB" id="3olNhgmFyCU" role="2OqNvi">
-              <ref role="3TsBF5" to="o1qp:3olNhgmGI3p" resolve="negated" />
+              <ref role="3TsBF5" to="o1qp:3olNhgmGI3p" resolve="isNegated" />
             </node>
           </node>
           <node concept="3clFbS" id="3olNhgmFyCV" role="3clFbx">
@@ -359,14 +359,14 @@
               <node concept="2OqwBi" id="3olNhgmFyD7" role="3fr31v">
                 <node concept="2Sf5sV" id="3olNhgmFyD8" role="2Oq$k0" />
                 <node concept="3TrcHB" id="3olNhgmFyD9" role="2OqNvi">
-                  <ref role="3TsBF5" to="o1qp:3olNhgmGI3p" resolve="negated" />
+                  <ref role="3TsBF5" to="o1qp:3olNhgmGI3p" resolve="isNegated" />
                 </node>
               </node>
             </node>
             <node concept="2OqwBi" id="3olNhgmFyDa" role="37vLTJ">
               <node concept="2Sf5sV" id="3olNhgmFyDb" role="2Oq$k0" />
               <node concept="3TrcHB" id="3olNhgmFyDc" role="2OqNvi">
-                <ref role="3TsBF5" to="o1qp:3olNhgmGI3p" resolve="negated" />
+                <ref role="3TsBF5" to="o1qp:3olNhgmGI3p" resolve="isNegated" />
               </node>
             </node>
           </node>

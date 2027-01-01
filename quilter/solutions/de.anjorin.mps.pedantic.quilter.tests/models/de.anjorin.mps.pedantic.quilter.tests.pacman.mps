@@ -45,7 +45,7 @@
       </concept>
       <concept id="3897246538722894038" name="de.anjorin.mps.pedantic.quilter.structure.GraphElement" flags="ngI" index="wDMR2">
         <property id="3897246538722894039" name="negationIndex" index="wDMR3" />
-        <property id="3897246538722894041" name="negated" index="wDMRd" />
+        <property id="3897246538722894041" name="isNegated" index="wDMRd" />
       </concept>
       <concept id="9165677041811057201" name="de.anjorin.mps.pedantic.quilter.structure.Quilt" flags="ng" index="1kaIM4">
         <child id="9165677041811057203" name="patterns" index="1kaIM6" />
@@ -60,15 +60,14 @@
   <node concept="1kaIM4" id="7WN1FkF6FrL">
     <property role="TrG5h" value="PacManPatterns" />
     <node concept="i5lS9" id="7WN1FkHV1TK" role="1kaIM6">
-      <property role="TrG5h" value="up" />
+      <property role="TrG5h" value="singlePacMan" />
       <node concept="i5lUX" id="7WN1FkHV25V" role="i5lTN">
         <property role="wDMR3" value="2" />
         <ref role="inhpc" node="7WN1FkHV25c" resolve="g" />
         <ref role="ilPBf" to="skvk:7WN1FkEYO4j" resolve="rows" />
         <ref role="inhpd" node="7WN1FkHV1VY" resolve="row1" />
       </node>
-      <node concept="i5lUX" id="7WN1FkHV2bg" role="i5lTN">
-        <property role="wDMR3" value="4" />
+      <node concept="i5lUX" id="3olNhgnjebK" role="i5lTN">
         <ref role="inhpc" node="7WN1FkHV25c" resolve="g" />
         <ref role="ilPBf" to="skvk:7WN1FkEYO4j" resolve="rows" />
         <ref role="inhpd" node="7WN1FkHV1WQ" resolve="row2" />
@@ -84,9 +83,18 @@
         <ref role="inhpd" node="7WN1FkHV1V8" resolve="f2" />
         <ref role="ilPBf" to="skvk:7WN1FkHTaGt" resolve="fields" />
       </node>
+      <node concept="i5lUX" id="3olNhgnjefe" role="i5lTN">
+        <ref role="inhpc" node="7WN1FkHV1Up" resolve="f1" />
+        <ref role="ilPBf" to="skvk:7WN1FkHUJxC" resolve="entity" />
+        <ref role="inhpd" node="3olNhgnjeej" resolve="p1" />
+      </node>
+      <node concept="i5lUX" id="3olNhgnjehN" role="i5lTN">
+        <ref role="inhpc" node="7WN1FkHV1V8" resolve="f2" />
+        <ref role="ilPBf" to="skvk:7WN1FkHUJxC" resolve="entity" />
+        <ref role="inhpd" node="3olNhgnjeeA" resolve="p2" />
+      </node>
       <node concept="i5lTj" id="7WN1FkHV25c" role="i5lTM">
         <property role="TrG5h" value="g" />
-        <property role="wDMRd" value="true" />
         <property role="wDMR3" value="0" />
         <ref role="ilKLL" to="skvk:7WN1FkEYO3N" resolve="Game" />
       </node>
@@ -97,38 +105,32 @@
       </node>
       <node concept="i5lTj" id="7WN1FkHV1Up" role="i5lTM">
         <property role="TrG5h" value="f1" />
-        <property role="wDMRd" value="true" />
         <ref role="ilKLL" to="skvk:7WN1FkEYO3O" resolve="Field" />
       </node>
       <node concept="i5lTj" id="7WN1FkHV1WQ" role="i5lTM">
         <property role="TrG5h" value="row2" />
         <property role="wDMRd" value="true" />
+        <property role="wDMR3" value="0" />
         <ref role="ilKLL" to="skvk:7WN1FkHTaGs" resolve="Row" />
       </node>
       <node concept="i5lTj" id="7WN1FkHV1V8" role="i5lTM">
         <property role="TrG5h" value="f2" />
-        <property role="wDMR3" value="2" />
+        <property role="wDMRd" value="true" />
+        <property role="wDMR3" value="0" />
         <ref role="ilKLL" to="skvk:7WN1FkEYO3O" resolve="Field" />
       </node>
-      <node concept="i5lUQ" id="7WN1FkHV1TL" role="i5lVX">
-        <ref role="i5lUR" node="7WN1FkHV1Up" resolve="f1" />
-        <ref role="i5lUO" node="7WN1FkHV1V8" resolve="f2" />
+      <node concept="i5lTj" id="3olNhgnjeej" role="i5lTM">
+        <property role="TrG5h" value="p1" />
+        <ref role="ilKLL" to="skvk:7WN1FkEYO3Q" resolve="Pacman" />
       </node>
-    </node>
-    <node concept="i5lS9" id="3olNhgmjN8$" role="1kaIM6">
-      <property role="TrG5h" value="freeField" />
-      <node concept="i5lUX" id="3olNhgmjN8Q" role="i5lTN">
-        <ref role="inhpc" node="3olNhgmjN8_" resolve="f" />
-        <ref role="ilPBf" to="skvk:7WN1FkHUJxC" resolve="entity" />
-        <ref role="inhpd" node="3olNhgmjN8H" resolve="e" />
+      <node concept="i5lTj" id="3olNhgnjeeA" role="i5lTM">
+        <property role="TrG5h" value="p2" />
+        <property role="wDMRd" value="true" />
+        <ref role="ilKLL" to="skvk:7WN1FkEYO3Q" resolve="Pacman" />
       </node>
-      <node concept="i5lTj" id="3olNhgmjN8_" role="i5lTM">
-        <property role="TrG5h" value="f" />
-        <ref role="ilKLL" to="skvk:7WN1FkEYO3O" resolve="Field" />
-      </node>
-      <node concept="i5lTj" id="3olNhgmjN8H" role="i5lTM">
-        <property role="TrG5h" value="e" />
-        <ref role="ilKLL" to="skvk:7WN1FkEYO3P" resolve="Entity" />
+      <node concept="i5lUQ" id="3olNhgnn$Gk" role="i5lVX">
+        <ref role="i5lUR" node="7WN1FkHV25c" resolve="g" />
+        <ref role="i5lUO" node="3olNhgnjeej" resolve="p1" />
       </node>
     </node>
   </node>

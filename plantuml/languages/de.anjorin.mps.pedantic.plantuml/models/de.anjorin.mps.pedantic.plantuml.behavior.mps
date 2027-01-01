@@ -3588,7 +3588,7 @@
                             <ref role="3cqZAo" node="3dX_vqgqmhq" resolve="supplier" />
                           </node>
                           <node concept="liA8E" id="7WN1FkHC6z3" role="2OqNvi">
-                            <ref role="37wK5l" node="7WN1FkHBSbB" resolve="getLabelForNode" />
+                            <ref role="37wK5l" node="7WN1FkHBSbB" resolve="getLabel" />
                             <node concept="37vLTw" id="7WN1FkHChQR" role="37wK5m">
                               <ref role="3cqZAo" node="3olNhgn2sz6" resolve="node" />
                             </node>
@@ -7855,7 +7855,7 @@
       </node>
     </node>
     <node concept="3clFb_" id="7WN1FkHBSbB" role="jymVt">
-      <property role="TrG5h" value="getLabelForNode" />
+      <property role="TrG5h" value="getLabel" />
       <node concept="3clFbS" id="7WN1FkHBSbE" role="3clF47">
         <node concept="3cpWs6" id="7WN1FkHBTKb" role="3cqZAp">
           <node concept="2YIFZM" id="7WN1FkHBUMU" role="3cqZAk">

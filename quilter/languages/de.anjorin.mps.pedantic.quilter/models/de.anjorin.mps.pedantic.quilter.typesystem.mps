@@ -879,7 +879,7 @@
     </node>
   </node>
   <node concept="2sgARr" id="7WN1FkGfjRu">
-    <property role="TrG5h" value="PrimitiveNodeSuperTypes" />
+    <property role="TrG5h" value="supertypesof_PrimitiveNode" />
     <property role="3GE5qa" value="typesystem.nodes" />
     <node concept="3clFbS" id="7WN1FkGfjRv" role="2sgrp5">
       <node concept="3cpWs8" id="3olNhglTGPC" role="3cqZAp">
@@ -993,7 +993,7 @@
     </node>
   </node>
   <node concept="18kY7G" id="7WN1FkGFouF">
-    <property role="TrG5h" value="ForbidCyclicPatternDependencies" />
+    <property role="TrG5h" value="check_CyclicPatternDependencies" />
     <property role="3GE5qa" value="typesystem.patterns" />
     <node concept="2XrIbr" id="7WN1FkGFA1j" role="2p_Lja">
       <property role="TrG5h" value="visitDependencies" />
@@ -1304,7 +1304,7 @@
   </node>
   <node concept="2sgARr" id="3olNhglTEFi">
     <property role="3GE5qa" value="typesystem.nodes" />
-    <property role="TrG5h" value="HigherOrderNodeSuperTypes" />
+    <property role="TrG5h" value="supertypesof_HigherOrderNode" />
     <node concept="3clFbS" id="3olNhglTEFj" role="2sgrp5">
       <node concept="3cpWs8" id="3olNhgmiCt6" role="3cqZAp">
         <node concept="3cpWsn" id="3olNhgmiCt7" role="3cpWs9">
@@ -1696,7 +1696,7 @@
   </node>
   <node concept="18kY7G" id="3olNhgmRTU_">
     <property role="3GE5qa" value="typesystem.nodes" />
-    <property role="TrG5h" value="IncidentLinksOfNegatedNode" />
+    <property role="TrG5h" value="check_NegatedLinks" />
     <node concept="3clFbS" id="3olNhgmRTUA" role="18ibNy">
       <node concept="3clFbJ" id="3olNhgmRTVe" role="3cqZAp">
         <node concept="2OqwBi" id="3olNhgmRU5v" role="3clFbw">
@@ -1704,7 +1704,7 @@
             <ref role="1YBMHb" node="3olNhgmRTUC" resolve="patternEdge" />
           </node>
           <node concept="3TrcHB" id="3olNhgmRUgu" role="2OqNvi">
-            <ref role="3TsBF5" to="o1qp:3olNhgmGI3p" resolve="negated" />
+            <ref role="3TsBF5" to="o1qp:3olNhgmGI3p" resolve="isNegated" />
           </node>
         </node>
         <node concept="3clFbS" id="3olNhgmRTVg" role="3clFbx">
@@ -1720,7 +1720,7 @@
                   </node>
                 </node>
                 <node concept="3TrcHB" id="3olNhgmS0QO" role="2OqNvi">
-                  <ref role="3TsBF5" to="o1qp:3olNhgmGI3p" resolve="negated" />
+                  <ref role="3TsBF5" to="o1qp:3olNhgmGI3p" resolve="isNegated" />
                 </node>
               </node>
               <node concept="2OqwBi" id="3olNhgmRURF" role="3uHU7B">
@@ -1733,7 +1733,7 @@
                   </node>
                 </node>
                 <node concept="3TrcHB" id="3olNhgmRVm7" role="2OqNvi">
-                  <ref role="3TsBF5" to="o1qp:3olNhgmGI3p" resolve="negated" />
+                  <ref role="3TsBF5" to="o1qp:3olNhgmGI3p" resolve="isNegated" />
                 </node>
               </node>
             </node>
@@ -1789,7 +1789,7 @@
                     </node>
                   </node>
                   <node concept="3TrcHB" id="3olNhgmS4ou" role="2OqNvi">
-                    <ref role="3TsBF5" to="o1qp:3olNhgmGI3p" resolve="negated" />
+                    <ref role="3TsBF5" to="o1qp:3olNhgmGI3p" resolve="isNegated" />
                   </node>
                 </node>
                 <node concept="2OqwBi" id="3olNhgmS1Pu" role="3uHU7B">
@@ -1802,7 +1802,7 @@
                     </node>
                   </node>
                   <node concept="3TrcHB" id="3olNhgmS2qY" role="2OqNvi">
-                    <ref role="3TsBF5" to="o1qp:3olNhgmGI3p" resolve="negated" />
+                    <ref role="3TsBF5" to="o1qp:3olNhgmGI3p" resolve="isNegated" />
                   </node>
                 </node>
               </node>
@@ -1856,6 +1856,91 @@
     <node concept="1YaCAy" id="3olNhgmRTUC" role="1YuTPh">
       <property role="TrG5h" value="patternEdge" />
       <ref role="1YaFvo" to="o1qp:3a0fNCw_m56" resolve="PatternEdge" />
+    </node>
+  </node>
+  <node concept="18kY7G" id="3olNhgni$r3">
+    <property role="3GE5qa" value="typesystem.nodes" />
+    <property role="TrG5h" value="check_InterfaceOfNodePattern" />
+    <node concept="3clFbS" id="3olNhgni$r4" role="18ibNy">
+      <node concept="3clFbJ" id="3olNhgni$rG" role="3cqZAp">
+        <node concept="2OqwBi" id="3olNhgni$YA" role="3clFbw">
+          <node concept="2OqwBi" id="3olNhgni$_X" role="2Oq$k0">
+            <node concept="1YBJjd" id="3olNhgni$rP" role="2Oq$k0">
+              <ref role="1YBMHb" node="3olNhgni$r6" resolve="nodePatternRole" />
+            </node>
+            <node concept="3TrEf2" id="3olNhgni$KV" role="2OqNvi">
+              <ref role="3Tt5mk" to="o1qp:3a0fNCw_m6b" resolve="intf" />
+            </node>
+          </node>
+          <node concept="3TrcHB" id="3olNhgni_sS" role="2OqNvi">
+            <ref role="3TsBF5" to="o1qp:3olNhgmGI3p" resolve="isNegated" />
+          </node>
+        </node>
+        <node concept="3clFbS" id="3olNhgni$rI" role="3clFbx">
+          <node concept="2MkqsV" id="3olNhgni_wt" role="3cqZAp">
+            <node concept="Xl_RD" id="3olNhgni_wA" role="2MkJ7o">
+              <property role="Xl_RC" value="The interface node of a higher order node pattern cannot be negated." />
+            </node>
+            <node concept="1YBJjd" id="3olNhgni_wK" role="1urrMF">
+              <ref role="1YBMHb" node="3olNhgni$r6" resolve="nodePatternRole" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1YaCAy" id="3olNhgni$r6" role="1YuTPh">
+      <property role="TrG5h" value="nodePatternRole" />
+      <ref role="1YaFvo" to="o1qp:3a0fNCw_m6a" resolve="NodePatternRole" />
+    </node>
+  </node>
+  <node concept="18kY7G" id="3olNhgni_Bq">
+    <property role="3GE5qa" value="typesystem.edges" />
+    <property role="TrG5h" value="check_InterfaceOfEdgePattern" />
+    <node concept="3clFbS" id="3olNhgni_Br" role="18ibNy">
+      <node concept="3clFbJ" id="3olNhgni_Bs" role="3cqZAp">
+        <node concept="22lmx$" id="3olNhgniARU" role="3clFbw">
+          <node concept="2OqwBi" id="3olNhgniBAN" role="3uHU7w">
+            <node concept="2OqwBi" id="3olNhgniB32" role="2Oq$k0">
+              <node concept="1YBJjd" id="3olNhgniASG" role="2Oq$k0">
+                <ref role="1YBMHb" node="3olNhgni_BA" resolve="edgePatternRole" />
+              </node>
+              <node concept="3TrEf2" id="3olNhgniBq_" role="2OqNvi">
+                <ref role="3Tt5mk" to="o1qp:3a0fNCw_m6e" resolve="intfTrg" />
+              </node>
+            </node>
+            <node concept="3TrcHB" id="3olNhgniC5H" role="2OqNvi">
+              <ref role="3TsBF5" to="o1qp:3olNhgmGI3p" resolve="isNegated" />
+            </node>
+          </node>
+          <node concept="2OqwBi" id="3olNhgni_Bt" role="3uHU7B">
+            <node concept="2OqwBi" id="3olNhgni_Bu" role="2Oq$k0">
+              <node concept="1YBJjd" id="3olNhgni_Bv" role="2Oq$k0">
+                <ref role="1YBMHb" node="3olNhgni_BA" resolve="edgePatternRole" />
+              </node>
+              <node concept="3TrEf2" id="3olNhgni_Bw" role="2OqNvi">
+                <ref role="3Tt5mk" to="o1qp:3a0fNCw_m6d" resolve="intfSrc" />
+              </node>
+            </node>
+            <node concept="3TrcHB" id="3olNhgni_Bx" role="2OqNvi">
+              <ref role="3TsBF5" to="o1qp:3olNhgmGI3p" resolve="isNegated" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbS" id="3olNhgni_By" role="3clFbx">
+          <node concept="2MkqsV" id="3olNhgni_Bz" role="3cqZAp">
+            <node concept="Xl_RD" id="3olNhgni_B$" role="2MkJ7o">
+              <property role="Xl_RC" value="The interface nodes of a higher order edge pattern cannot be negated." />
+            </node>
+            <node concept="1YBJjd" id="3olNhgni_B_" role="1urrMF">
+              <ref role="1YBMHb" node="3olNhgni_BA" resolve="edgePatternRole" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1YaCAy" id="3olNhgni_BA" role="1YuTPh">
+      <property role="TrG5h" value="edgePatternRole" />
+      <ref role="1YaFvo" to="o1qp:3a0fNCw_m6c" resolve="EdgePatternRole" />
     </node>
   </node>
 </model>

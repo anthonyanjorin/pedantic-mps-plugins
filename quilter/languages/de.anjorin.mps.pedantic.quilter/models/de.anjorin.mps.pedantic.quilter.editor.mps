@@ -542,7 +542,7 @@
                     <node concept="pncrf" id="3olNhgmIz3T" role="1m5AlR" />
                   </node>
                   <node concept="3TrcHB" id="3olNhgmI$mG" role="2OqNvi">
-                    <ref role="3TsBF5" to="o1qp:3olNhgmGI3p" resolve="negated" />
+                    <ref role="3TsBF5" to="o1qp:3olNhgmGI3p" resolve="isNegated" />
                   </node>
                 </node>
                 <node concept="2OqwBi" id="3olNhgmIyjU" role="3uHU7B">
@@ -718,7 +718,7 @@
             <node concept="2OqwBi" id="3olNhgmGIgb" role="3clFbG">
               <node concept="pncrf" id="3olNhgmGIgc" role="2Oq$k0" />
               <node concept="3TrcHB" id="3olNhgmGIgd" role="2OqNvi">
-                <ref role="3TsBF5" to="o1qp:3olNhgmGI3p" resolve="negated" />
+                <ref role="3TsBF5" to="o1qp:3olNhgmGI3p" resolve="isNegated" />
               </node>
             </node>
           </node>

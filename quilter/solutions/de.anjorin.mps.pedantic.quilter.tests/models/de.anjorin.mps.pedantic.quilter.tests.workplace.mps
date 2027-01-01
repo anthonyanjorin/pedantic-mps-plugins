@@ -39,7 +39,7 @@
         <reference id="3638978017807003082" name="pattern" index="ilPbK" />
       </concept>
       <concept id="3897246538722894038" name="de.anjorin.mps.pedantic.quilter.structure.GraphElement" flags="ngI" index="wDMR2">
-        <property id="3897246538722894041" name="negated" index="wDMRd" />
+        <property id="3897246538722894041" name="isNegated" index="wDMRd" />
       </concept>
       <concept id="9165677041811057201" name="de.anjorin.mps.pedantic.quilter.structure.Quilt" flags="ng" index="1kaIM4">
         <child id="9165677041811057203" name="patterns" index="1kaIM6" />
@@ -61,6 +61,7 @@
       </node>
       <node concept="i5lTj" id="3olNhglS3Ue" role="i5lTM">
         <property role="TrG5h" value="e1" />
+        <property role="wDMRd" value="true" />
         <ref role="ilKLL" to="ibzr:3olNhglPYMb" resolve="Employee" />
       </node>
       <node concept="i5lTj" id="3olNhglS3Wk" role="i5lTM">

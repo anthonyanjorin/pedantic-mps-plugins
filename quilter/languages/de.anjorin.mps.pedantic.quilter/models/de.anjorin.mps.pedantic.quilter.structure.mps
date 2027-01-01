@@ -317,7 +317,7 @@
     </node>
     <node concept="1TJgyi" id="3olNhgmGI3p" role="1TKVEl">
       <property role="IQ2nx" value="3897246538722894041" />
-      <property role="TrG5h" value="negated" />
+      <property role="TrG5h" value="isNegated" />
       <ref role="AX2Wp" to="tpck:fKAQMTB" resolve="boolean" />
     </node>
   </node>
